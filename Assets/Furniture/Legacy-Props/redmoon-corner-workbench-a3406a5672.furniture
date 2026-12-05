@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "Стол Рэдмун-тян",
+  "placement": "floor",
+  "defaultView": "front",
+  "footprint": [
+    4,
+    1
+  ],
+  "solid": false,
+  "views": {
+    "front": {
+      "image": "Assets/Mansion/Locations/Redmoon-Corner/workbench.png",
+      "width": 57,
+      "height": 42,
+      "footprint": [
+        4,
+        1
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    }
+  }
+}

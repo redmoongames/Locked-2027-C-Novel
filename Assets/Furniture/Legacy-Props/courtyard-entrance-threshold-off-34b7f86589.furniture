@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "entrance_threshold_off",
+  "placement": "floor",
+  "defaultView": "front",
+  "footprint": [
+    2,
+    1
+  ],
+  "solid": false,
+  "views": {
+    "front": {
+      "image": "Assets/Mansion/Locations/Courtyard/entrance_threshold_off.png",
+      "width": 40,
+      "height": 6,
+      "footprint": [
+        2,
+        1
+      ],
+      "offset": [
+        0.0,
+        0
+      ]
+    }
+  }
+}

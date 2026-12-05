@@ -1,0 +1,11 @@
+{
+  "lines": [
+    {
+      "text": "Go to panel 1, then switch on panel 2 by the dining room. That will open the front entrance.",
+      "speaker": "Alpina · radio",
+      "portrait": "Assets/Visual-Novel/characters/alpina/portraits/c01-warning.png"
+    }
+  ],
+  "seconds": 11.0,
+  "sound": "Assets/SFX/radio_chirp.wav"
+}

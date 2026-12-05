@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "Операционный светильник",
+  "placement": "ceiling",
+  "defaultView": "2x2",
+  "footprint": [
+    2,
+    2
+  ],
+  "solid": false,
+  "views": {
+    "2x2": {
+      "image": "Assets/Mansion/Props/Sprites/hanging_objects/clinical_surgical_light/2x2.png",
+      "width": 32,
+      "height": 32,
+      "footprint": [
+        2,
+        2
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    }
+  }
+}

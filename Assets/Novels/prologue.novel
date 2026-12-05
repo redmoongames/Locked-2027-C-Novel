@@ -1,0 +1,13 @@
+{
+  "lines": [
+    {
+      "text": "The last thing I remember is my phone lighting up on the table.",
+      "speaker": "Max"
+    },
+    {
+      "text": "I reached for it. Then everything went quiet.",
+      "speaker": "Max"
+    }
+  ],
+  "next": "upper-floor"
+}

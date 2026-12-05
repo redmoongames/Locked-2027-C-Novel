@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "name": "Ларь у входа",
+  "placement": "floor",
+  "defaultView": "front",
+  "footprint": [
+    1,
+    1
+  ],
+  "solid": false,
+  "views": {
+    "front": {
+      "image": "Assets/Mansion/Props/Mansion-Props/sprites.png",
+      "width": 14,
+      "height": 44,
+      "footprint": [
+        1,
+        1
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "spriteRegion": [
+        304,
+        196,
+        14,
+        44
+      ]
+    }
+  }
+}

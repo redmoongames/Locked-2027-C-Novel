@@ -1,0 +1,9 @@
+{
+  "lines": [
+    {
+      "text": "He passed away this morning. He never woke up.",
+      "speaker": "Doctor"
+    }
+  ],
+  "next": "start"
+}

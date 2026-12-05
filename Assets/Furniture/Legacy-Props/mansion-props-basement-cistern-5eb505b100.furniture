@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "Резервуар",
+  "placement": "floor",
+  "defaultView": "front",
+  "footprint": [
+    3,
+    1
+  ],
+  "solid": false,
+  "views": {
+    "front": {
+      "image": "Assets/Mansion/Props/Mansion-Props/basement_cistern.png",
+      "width": 48,
+      "height": 30,
+      "footprint": [
+        3,
+        1
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    }
+  }
+}

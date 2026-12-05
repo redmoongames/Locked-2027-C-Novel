@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "hospital-epilogue",
+  "name": "Эпилог в больнице",
+  "objects": [
+    {
+      "id": "novel",
+      "name": "Эпилог в больнице",
+      "type": "VisualNovel",
+      "asset": "Assets/Novels/hospital_epilogue.novel",
+      "mode": "modal",
+      "layout": "Assets/UI/dialogue.rml",
+      "autoplay": true
+    }
+  ]
+}

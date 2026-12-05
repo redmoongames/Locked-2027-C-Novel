@@ -1,0 +1,11 @@
+{
+  "lines": [
+    {
+      "text": "Turn on the pendant light",
+      "speaker": ""
+    }
+  ],
+  "setFlags": [
+    "kitchen_center"
+  ]
+}

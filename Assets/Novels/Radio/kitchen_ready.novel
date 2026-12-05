@@ -1,0 +1,11 @@
+{
+  "lines": [
+    {
+      "text": "The light reached the dining room. I unlocked the basement hatch in the hall.",
+      "speaker": "Hoshi · Radio",
+      "portrait": "Assets/Visual-Novel/characters/hoshi/portraits/c04-relief.png"
+    }
+  ],
+  "seconds": 7.0,
+  "sound": "Assets/SFX/radio_chirp.wav"
+}

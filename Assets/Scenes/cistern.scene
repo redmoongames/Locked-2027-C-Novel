@@ -1,0 +1,344 @@
+{
+  "schema": 1,
+  "id": "cistern",
+  "name": "Подвал · цистерна",
+  "objects": [
+    {
+      "id": "map",
+      "name": "Подвал · цистерна",
+      "type": "Map2D",
+      "asset": "Assets/Mansion/Maps/mansion_basement_cistern_320.tmj",
+      "ambient": "#504858",
+      "collisionConditions": {},
+      "sceneObjectLayers": [
+        "props_depth",
+        "lights",
+        "entities"
+      ],
+      "children": [
+        {
+          "id": "camera",
+          "name": "Камера 2D",
+          "type": "Camera",
+          "x": 152,
+          "y": 72,
+          "width": 480,
+          "height": 270,
+          "follow": true
+        },
+        {
+          "id": "player",
+          "name": "Player",
+          "type": "Player",
+          "x": 152,
+          "y": 72,
+          "asset": "Assets/UI/Loading-Screen/max.png",
+          "spriteRegion": [
+            48,
+            34,
+            290,
+            290
+          ],
+          "width": 20,
+          "height": 20,
+          "anchorX": 10,
+          "anchorY": 20,
+          "speed": 63.0,
+          "footWidth": 12,
+          "footHeight": 8,
+          "footAnchorY": 1,
+          "walkFrames": 0
+        },
+        {
+          "id": "furniture",
+          "name": "Мебель и декор",
+          "type": "Group",
+          "children": [
+            {
+              "id": "furniture-163",
+              "name": "Up to the foyer",
+              "type": "Furniture",
+              "x": 128,
+              "y": 16,
+              "asset": "Assets/Furniture/Legacy-Props/mansion-props-stairs-basement-hall-fe66c6c481.furniture",
+              "solid": false,
+              "overhead": false,
+              "depthOffset": -56,
+              "orientation": "front"
+            },
+            {
+              "id": "furniture-167",
+              "name": "Deeper into the basement",
+              "type": "Furniture",
+              "x": 180,
+              "y": 200,
+              "asset": "Assets/Furniture/Legacy-Props/mansion-props-stairs-hall-basement-135735905e.furniture",
+              "solid": false,
+              "overhead": false,
+              "depthOffset": -56,
+              "orientation": "front"
+            },
+            {
+              "id": "furniture-172",
+              "name": "Резервуар",
+              "type": "Furniture",
+              "x": 158,
+              "y": 123,
+              "asset": "Assets/Furniture/Legacy-Props/mansion-props-basement-cistern-5eb505b100.furniture",
+              "solid": false,
+              "overhead": false,
+              "depthOffset": 0,
+              "orientation": "front"
+            },
+            {
+              "id": "furniture-173",
+              "name": "Труба над резервуаром",
+              "type": "Furniture",
+              "x": 192,
+              "y": 48,
+              "asset": "Assets/Furniture/Wall-Decor/pipe.furniture",
+              "solid": false,
+              "overhead": false,
+              "depthOffset": -16,
+              "orientation": "3x1"
+            },
+            {
+              "id": "furniture-176",
+              "name": "Скамья у стены",
+              "type": "Furniture",
+              "x": 48,
+              "y": 160,
+              "asset": "Assets/Furniture/Furniture/waiting-bench.furniture",
+              "solid": false,
+              "overhead": false,
+              "depthOffset": 0,
+              "orientation": "front"
+            }
+          ]
+        },
+        {
+          "id": "lighting",
+          "name": "Освещение",
+          "type": "Group",
+          "children": [
+            {
+              "id": "light-179",
+              "name": "Свет 1",
+              "type": "Light2D",
+              "x": 182,
+              "y": 146,
+              "shape": "point",
+              "radius": 70,
+              "intensity": 0.756,
+              "color": "#73a4b9",
+              "enabled": true
+            },
+            {
+              "id": "light-180",
+              "name": "Свет 2",
+              "type": "Light2D",
+              "x": 152,
+              "y": 70,
+              "shape": "point",
+              "radius": 43,
+              "intensity": 0.612,
+              "color": "#91aeb2",
+              "enabled": true
+            },
+            {
+              "id": "light-181",
+              "name": "Свет 3",
+              "type": "Light2D",
+              "x": 150,
+              "y": 174,
+              "shape": "point",
+              "radius": 68,
+              "intensity": 0.54,
+              "color": "#aaa19b",
+              "enabled": true
+            },
+            {
+              "id": "light-182",
+              "name": "Свет 4",
+              "type": "Light2D",
+              "x": 200,
+              "y": 218,
+              "shape": "point",
+              "radius": 50,
+              "intensity": 0.648,
+              "color": "#ad937a",
+              "enabled": true
+            }
+          ]
+        },
+        {
+          "id": "entities",
+          "name": "Персонажи и взаимодействия",
+          "type": "Group",
+          "children": [
+            {
+              "id": "Резервуар",
+              "name": "Резервуар",
+              "type": "Interaction2D",
+              "x": 172,
+              "y": 154,
+              "width": 14,
+              "height": 6,
+              "placeholder": false,
+              "reach": 24,
+              "on_interaction": [
+                {
+                  "type": "start_novel",
+                  "target": "novel-Резервуар"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stairs",
+          "name": "Лестницы",
+          "type": "Group",
+          "children": [
+            {
+              "id": "stairs-166",
+              "name": "Подъём в холл",
+              "type": "Trigger",
+              "x": 135,
+              "y": 16,
+              "width": 34,
+              "height": 56,
+              "on_enter": [
+                {
+                  "type": "load_scene",
+                  "target": "mansion",
+                  "spawn": "from_basement"
+                }
+              ]
+            },
+            {
+              "id": "stairs-170",
+              "name": "Глубже в подвал",
+              "type": "Trigger",
+              "x": 187,
+              "y": 200,
+              "width": 26,
+              "height": 56,
+              "on_enter": [
+                {
+                  "type": "load_scene",
+                  "target": "stores",
+                  "spawn": "from_hall"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sceneCollisionIds": [],
+      "extraTilesets": [
+        {
+          "source": "Assets/Mansion/Locations/Courtyard/terrain.tsj",
+          "firstgid": 5440
+        },
+        {
+          "source": "Assets/Mansion/Locations/Hoshi-Corridor/terrain.tsj",
+          "firstgid": 5587
+        },
+        {
+          "source": "Assets/Mansion/Locations/Hoshi-Kitchen/terrain.tsj",
+          "firstgid": 5627
+        },
+        {
+          "source": "Assets/Mansion/Locations/Hoshi-Room/terrain.tsj",
+          "firstgid": 5651
+        },
+        {
+          "source": "Assets/Mansion/Locations/Mari-Room/terrain.tsj",
+          "firstgid": 5667
+        },
+        {
+          "source": "Assets/Mansion/Locations/Mari-Wing/terrain.tsj",
+          "firstgid": 5715
+        },
+        {
+          "source": "Assets/Mansion/Props/Mansion-Props/carpets.tsj",
+          "firstgid": 5743
+        },
+        {
+          "source": "Assets/Mansion/Props/Mansion-Props/terrain.tsj",
+          "firstgid": 5839
+        },
+        {
+          "source": "Assets/Mansion/Props/Mansion-Props/terrain_attic.tsj",
+          "firstgid": 6267
+        },
+        {
+          "source": "Assets/Mansion/Props/Mansion-Props/terrain_basement.tsj",
+          "firstgid": 6362
+        },
+        {
+          "source": "Assets/Mansion/Props/Mansion-Props/terrain_basement_stores.tsj",
+          "firstgid": 6510
+        },
+        {
+          "source": "Assets/Mansion/Props/Sprites/tiles/alpina_cabin/terrain.tsj",
+          "firstgid": 6659
+        },
+        {
+          "source": "Assets/Mansion/Props/Sprites/tiles/cemetery/terrain.tsj",
+          "firstgid": 6699
+        },
+        {
+          "source": "Assets/Mansion/Props/Sprites/tiles/clinical/terrain.tsj",
+          "firstgid": 6711
+        },
+        {
+          "source": "Assets/Mansion/Props/Sprites/tiles/electrical/terrain.tsj",
+          "firstgid": 6723
+        },
+        {
+          "source": "Assets/Mansion/Props/Sprites/tiles/greenhouse_concepts/terrain.tsj",
+          "firstgid": 6747
+        },
+        {
+          "source": "Assets/Mansion/Props/Sprites/tiles/kitchen/terrain.tsj",
+          "firstgid": 6827
+        },
+        {
+          "source": "Assets/Mansion/Locations/Courtyard/mansion_night_walls.tsj",
+          "firstgid": 6867
+        },
+        {
+          "source": "Assets/Mansion/Locations/Garden/terrain.tsj",
+          "firstgid": 6931
+        },
+        {
+          "source": "Assets/Mansion/Locations/Street/terrain.tsj",
+          "firstgid": 6963
+        }
+      ]
+    },
+    {
+      "id": "hud",
+      "name": "Интерфейс особняка",
+      "type": "Interface",
+      "asset": "Assets/UI/hud.rml"
+    },
+    {
+      "id": "dialogues",
+      "name": "Диалоги",
+      "type": "Group",
+      "children": [
+        {
+          "id": "novel-Резервуар",
+          "name": "Резервуар",
+          "type": "VisualNovel",
+          "asset": "Assets/Novels/Objects/cistern-Резервуар.novel",
+          "mode": "modal",
+          "layout": "Assets/UI/dialogue.rml"
+        }
+      ]
+    }
+  ]
+}

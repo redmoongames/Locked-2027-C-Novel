@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "Ящик с тестовыми сборками",
+  "placement": "floor",
+  "defaultView": "front",
+  "footprint": [
+    2,
+    1
+  ],
+  "solid": false,
+  "views": {
+    "front": {
+      "image": "Assets/Mansion/Locations/Redmoon-Corner/test_crate.png",
+      "width": 25,
+      "height": 23,
+      "footprint": [
+        2,
+        1
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    }
+  }
+}

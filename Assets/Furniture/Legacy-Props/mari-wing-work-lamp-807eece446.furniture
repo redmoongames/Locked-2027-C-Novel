@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "name": "Рабочая лампа",
+  "placement": "wall",
+  "defaultView": "front",
+  "footprint": [
+    2,
+    1
+  ],
+  "solid": false,
+  "views": {
+    "front": {
+      "image": "Assets/Mansion/Locations/Mari-Wing/work_lamp.png",
+      "width": 32,
+      "height": 16,
+      "footprint": [
+        2,
+        1
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "spriteRegion": [
+        0,
+        0,
+        32,
+        16
+      ]
+    }
+  }
+}

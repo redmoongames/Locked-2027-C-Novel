@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "Up to the upper floor",
+  "placement": "floor",
+  "defaultView": "front",
+  "footprint": [
+    7,
+    1
+  ],
+  "solid": false,
+  "views": {
+    "front": {
+      "image": "Assets/Mansion/Architecture/attic_stairs/central_up.png",
+      "width": 112,
+      "height": 112,
+      "footprint": [
+        7,
+        1
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    }
+  }
+}

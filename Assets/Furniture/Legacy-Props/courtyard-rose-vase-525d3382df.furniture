@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "rose_vase",
+  "placement": "floor",
+  "defaultView": "front",
+  "footprint": [
+    1,
+    1
+  ],
+  "solid": false,
+  "views": {
+    "front": {
+      "image": "Assets/Mansion/Locations/Courtyard/rose_vase.png",
+      "width": 13,
+      "height": 20,
+      "footprint": [
+        1,
+        1
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    }
+  }
+}

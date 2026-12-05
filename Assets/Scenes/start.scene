@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "start",
+  "name": "Главное меню",
+  "objects": [
+    {
+      "id": "menu",
+      "name": "Главное меню",
+      "type": "Interface",
+      "asset": "Assets/UI/main-menu.rml"
+    }
+  ],
+  "backgroundScene": "mansion",
+  "backgroundSpawn": "yard"
+}

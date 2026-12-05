@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "awakening",
+  "name": "Пробуждение",
+  "objects": [
+    {
+      "id": "novel",
+      "name": "Пробуждение",
+      "type": "VisualNovel",
+      "asset": "Assets/Novels/awakening.novel",
+      "mode": "modal",
+      "layout": "Assets/UI/dialogue.rml",
+      "autoplay": true
+    }
+  ]
+}

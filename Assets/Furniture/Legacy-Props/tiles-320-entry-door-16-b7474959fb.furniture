@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "Главная дверь",
+  "placement": "floor",
+  "defaultView": "front",
+  "footprint": [
+    2,
+    1
+  ],
+  "solid": false,
+  "views": {
+    "front": {
+      "image": "Assets/Mansion/Architecture/Tiles-320/entry_door_16.png",
+      "width": 32,
+      "height": 48,
+      "footprint": [
+        2,
+        1
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    }
+  }
+}

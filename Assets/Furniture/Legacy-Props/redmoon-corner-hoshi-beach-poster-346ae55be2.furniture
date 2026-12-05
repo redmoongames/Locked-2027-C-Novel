@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "hoshi_beach_poster",
+  "placement": "floor",
+  "defaultView": "front",
+  "footprint": [
+    2,
+    1
+  ],
+  "solid": false,
+  "views": {
+    "front": {
+      "image": "Assets/Mansion/Locations/Redmoon-Corner/hoshi_beach_poster.png",
+      "width": 24,
+      "height": 26,
+      "footprint": [
+        2,
+        1
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    }
+  }
+}

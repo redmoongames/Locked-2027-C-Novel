@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "name": "Запасной стул у стены",
+  "placement": "floor",
+  "defaultView": "front",
+  "footprint": [
+    1,
+    1
+  ],
+  "solid": false,
+  "views": {
+    "front": {
+      "image": "Assets/Mansion/Props/Sprites/objects/chair/stored/front.png",
+      "width": 16,
+      "height": 34,
+      "footprint": [
+        1,
+        1
+      ],
+      "offset": [
+        0,
+        -18
+      ],
+      "spriteRegion": [
+        0,
+        0,
+        16,
+        34
+      ]
+    }
+  }
+}

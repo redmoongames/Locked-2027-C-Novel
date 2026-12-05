@@ -1,0 +1,11 @@
+{
+  "lines": [
+    {
+      "text": "I made it upstairs. The workshop door is ajar. If you’re going to see Mari, stop by.",
+      "speaker": "Hoshi · Radio",
+      "portrait": "Assets/Visual-Novel/characters/hoshi/portraits/c02-quiet-reply.png"
+    }
+  ],
+  "seconds": 7.0,
+  "sound": "Assets/SFX/radio_chirp.wav"
+}

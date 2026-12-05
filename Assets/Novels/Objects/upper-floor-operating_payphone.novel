@@ -1,0 +1,12 @@
+{
+  "lines": [
+    {
+      "text": "Max? It’s Alpina. Follow the corridor to the library and pick up the radio. I’ll be listening.",
+      "speaker": "Alpina · Radio"
+    }
+  ],
+  "setFlags": [
+    "payphone_answered"
+  ],
+  "sound": "Assets/SFX/radio_chirp.wav"
+}

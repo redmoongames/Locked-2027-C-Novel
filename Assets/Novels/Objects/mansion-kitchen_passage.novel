@@ -1,0 +1,12 @@
+{
+  "lines": [
+    {
+      "text": "Turn on the dining room doorway light",
+      "speaker": ""
+    }
+  ],
+  "setFlags": [
+    "kitchen_passage",
+    "kitchen_restored"
+  ]
+}

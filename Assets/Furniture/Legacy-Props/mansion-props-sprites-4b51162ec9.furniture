@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "name": "Закрытый ящик со снимками",
+  "placement": "floor",
+  "defaultView": "front",
+  "footprint": [
+    1,
+    1
+  ],
+  "solid": false,
+  "views": {
+    "front": {
+      "image": "Assets/Mansion/Props/Mansion-Props/sprites.png",
+      "width": 17,
+      "height": 12,
+      "footprint": [
+        1,
+        1
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "spriteRegion": [
+        214,
+        114,
+        17,
+        12
+      ]
+    }
+  }
+}

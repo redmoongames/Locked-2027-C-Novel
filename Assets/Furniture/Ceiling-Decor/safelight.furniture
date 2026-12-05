@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "name": "Красный фонарь",
+  "placement": "ceiling",
+  "defaultView": "2x1",
+  "footprint": [
+    2,
+    1
+  ],
+  "solid": false,
+  "views": {
+    "2x1": {
+      "image": "Assets/Mansion/Props/Sprites/hanging_objects/safelight/2x1.png",
+      "width": 32,
+      "height": 16,
+      "footprint": [
+        2,
+        1
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    "2x1_unlit": {
+      "image": "Assets/Mansion/Props/Sprites/hanging_objects/safelight/2x1_unlit.png",
+      "width": 32,
+      "height": 16,
+      "footprint": [
+        2,
+        1
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    }
+  }
+}

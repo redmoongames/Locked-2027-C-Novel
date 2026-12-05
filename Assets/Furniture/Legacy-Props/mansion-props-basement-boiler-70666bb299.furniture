@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "Старый котёл",
+  "placement": "floor",
+  "defaultView": "front",
+  "footprint": [
+    3,
+    1
+  ],
+  "solid": false,
+  "views": {
+    "front": {
+      "image": "Assets/Mansion/Props/Mansion-Props/basement_boiler.png",
+      "width": 42,
+      "height": 44,
+      "footprint": [
+        3,
+        1
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    }
+  }
+}

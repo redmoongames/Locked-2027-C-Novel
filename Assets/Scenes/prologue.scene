@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "prologue",
+  "name": "Пролог",
+  "objects": [
+    {
+      "id": "novel",
+      "name": "Пролог Макса",
+      "type": "VisualNovel",
+      "asset": "Assets/Novels/prologue.novel",
+      "mode": "modal",
+      "layout": "Assets/UI/dialogue.rml",
+      "autoplay": true
+    },
+    {
+      "id": "controls",
+      "name": "Управление прологом",
+      "type": "Interface",
+      "asset": "Assets/UI/prologue-controls.rml"
+    }
+  ]
+}

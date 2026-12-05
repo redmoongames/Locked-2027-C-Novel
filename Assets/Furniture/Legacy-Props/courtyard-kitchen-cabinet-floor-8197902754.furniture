@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "Следы шкафа на паркете",
+  "placement": "floor",
+  "defaultView": "front",
+  "footprint": [
+    8,
+    1
+  ],
+  "solid": false,
+  "views": {
+    "front": {
+      "image": "Assets/Mansion/Locations/Courtyard/kitchen_cabinet_floor.png",
+      "width": 132,
+      "height": 16,
+      "footprint": [
+        8,
+        1
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    }
+  }
+}

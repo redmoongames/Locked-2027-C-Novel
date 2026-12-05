@@ -1,0 +1,11 @@
+{
+  "lines": [
+    {
+      "text": "Max, the passage is clear. But there are strange shadows in the kitchen. I can’t get through. Can you light the kitchen?",
+      "speaker": "Hoshi · Radio",
+      "portrait": "Assets/Visual-Novel/characters/hoshi/portraits/c03-radio-anxiety.png"
+    }
+  ],
+  "seconds": 7.6,
+  "sound": "Assets/SFX/hoshi_kitchen_radio.wav"
+}

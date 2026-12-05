@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "Светозащитная портьера",
+  "placement": "floor",
+  "defaultView": "front",
+  "footprint": [
+    2,
+    1
+  ],
+  "solid": false,
+  "views": {
+    "front": {
+      "image": "Assets/Mansion/Locations/Hoshi-Kitchen/darkroom_entry.png",
+      "width": 34,
+      "height": 22,
+      "footprint": [
+        2,
+        1
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    }
+  }
+}

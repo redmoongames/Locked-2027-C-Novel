@@ -1,0 +1,24 @@
+{
+  "lines": [
+    {
+      "text": "I compared the photos. The marks on the walls still match through level nine. After that I have two different stairs.",
+      "speaker": "Alpina",
+      "pose": "Assets/Visual-Novel/Legacy/dialogue/alpina.png"
+    },
+    {
+      "text": "And what do you want to check?",
+      "speaker": "Max",
+      "pose": "Assets/Visual-Novel/Legacy/dialogue/alpina.png"
+    },
+    {
+      "text": "Take the service stairs down to level ten. When you get back, tell me where they led.",
+      "speaker": "Alpina",
+      "pose": "Assets/Visual-Novel/Legacy/dialogue/alpina.png"
+    },
+    {
+      "text": "Bring me any news from down there and I’ll trade you the key with two notches. That’ll open the greenhouse.",
+      "speaker": "Alpina",
+      "pose": "Assets/Visual-Novel/Legacy/dialogue/alpina.png"
+    }
+  ]
+}

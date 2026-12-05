@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "name": "Убранный таз",
+  "placement": "floor",
+  "defaultView": "front",
+  "footprint": [
+    1,
+    1
+  ],
+  "solid": false,
+  "views": {
+    "front": {
+      "image": "Assets/Mansion/Props/Sprites/objects/basin/stored/side.png",
+      "width": 16,
+      "height": 18,
+      "footprint": [
+        1,
+        1
+      ],
+      "offset": [
+        0,
+        -2
+      ],
+      "spriteRegion": [
+        0,
+        0,
+        16,
+        18
+      ]
+    }
+  }
+}

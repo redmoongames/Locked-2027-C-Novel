@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "name": "Подвесной светильник кухни",
+  "placement": "ceiling",
+  "defaultView": "front",
+  "footprint": [
+    2,
+    2
+  ],
+  "solid": false,
+  "views": {
+    "front": {
+      "image": "Assets/Mansion/Props/Sprites/hanging_objects/kitchen_pendant/front.png",
+      "width": 32,
+      "height": 32,
+      "footprint": [
+        2,
+        2
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    "front_off": {
+      "image": "Assets/Mansion/Props/Sprites/hanging_objects/kitchen_pendant/front_off.png",
+      "width": 32,
+      "height": 32,
+      "footprint": [
+        2,
+        2
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    }
+  }
+}

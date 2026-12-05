@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "След шкафа на стене",
+  "placement": "floor",
+  "defaultView": "front",
+  "footprint": [
+    4,
+    1
+  ],
+  "solid": false,
+  "views": {
+    "front": {
+      "image": "Assets/Mansion/Locations/Courtyard/kitchen_cabinet_wall.png",
+      "width": 64,
+      "height": 32,
+      "footprint": [
+        4,
+        1
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    }
+  }
+}

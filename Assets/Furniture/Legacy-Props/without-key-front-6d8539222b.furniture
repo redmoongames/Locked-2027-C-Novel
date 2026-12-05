@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "Каменный ворон без ключа",
+  "placement": "floor",
+  "defaultView": "front",
+  "footprint": [
+    1,
+    1
+  ],
+  "solid": false,
+  "views": {
+    "front": {
+      "image": "Assets/Mansion/Props/Sprites/objects/mari_raven/without_key/front.png",
+      "width": 16,
+      "height": 38,
+      "footprint": [
+        1,
+        1
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    }
+  }
+}

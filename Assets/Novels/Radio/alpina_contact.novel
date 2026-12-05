@@ -1,0 +1,11 @@
+{
+  "lines": [
+    {
+      "text": "Max? It’s Alpina. I’ll help you get out of the mansion. Take the radio with you. The way out is through the hall.",
+      "speaker": "Alpina · radio",
+      "portrait": "Assets/Visual-Novel/characters/alpina/portraits/c03-radio-question.png"
+    }
+  ],
+  "seconds": 9.0,
+  "sound": "Assets/SFX/radio_chirp.wav"
+}

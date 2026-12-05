@@ -1,0 +1,2528 @@
+{
+  "id": "upper-floor",
+  "name": "Особняк · второй этаж",
+  "objects": [
+    {
+      "ambient": "#504858",
+      "asset": "Assets/Mansion/Maps/mansion_courtyard_attic_320.tmj",
+      "children": [
+        {
+          "follow": true,
+          "height": 270,
+          "id": "camera",
+          "name": "Камера 2D",
+          "type": "Camera",
+          "width": 480,
+          "x": 1176,
+          "y": 892
+        },
+        {
+          "anchorX": 10,
+          "anchorY": 20,
+          "asset": "Assets/UI/Loading-Screen/max.png",
+          "footAnchorY": 1,
+          "footHeight": 8,
+          "footWidth": 12,
+          "height": 20,
+          "id": "player",
+          "name": "Player",
+          "speed": 63.0,
+          "spriteRegion": [
+            48,
+            34,
+            290,
+            290
+          ],
+          "type": "Player",
+          "walkFrames": 0,
+          "width": 20,
+          "x": 1176.0,
+          "y": 872.0
+        },
+        {
+          "children": [
+            {
+              "asset": "Assets/Furniture/Legacy-Props/redmoon-corner-hoshi-beach-poster-346ae55be2.furniture",
+              "depthOffset": -32,
+              "id": "furniture-49",
+              "name": "hoshi_beach_poster",
+              "orientation": "front",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 604,
+              "y": 803
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/hoshi-room-single-bed.furniture",
+              "depthOffset": 0,
+              "id": "furniture-50",
+              "name": "Односпальная кровать Хоши",
+              "orientation": "front",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 464,
+              "y": 832
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/hoshi-room-low-crates.furniture",
+              "depthOffset": 0,
+              "id": "furniture-52",
+              "name": "Низкие ящики",
+              "orientation": "front",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 480,
+              "y": 896
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/hoshi-room-compact-bench.furniture",
+              "depthOffset": 0,
+              "id": "furniture-54",
+              "name": "Компактный верстак",
+              "orientation": "front",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 672,
+              "y": 832
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/hoshi-room-box-tower.furniture",
+              "depthOffset": 0,
+              "id": "furniture-56",
+              "name": "Высокая стопка коробок",
+              "orientation": "front",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 752,
+              "y": 832
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/hoshi-room-fabric-rolls.furniture",
+              "depthOffset": 0,
+              "id": "furniture-58",
+              "name": "Рулоны ткани",
+              "orientation": "left",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 784,
+              "y": 880
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/hoshi-room-box-tower.furniture",
+              "depthOffset": 0,
+              "id": "furniture-60",
+              "name": "Высокая стопка коробок",
+              "orientation": "front",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 752,
+              "y": 912
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/hoshi-room-fabric-rolls.furniture",
+              "depthOffset": 0,
+              "id": "furniture-62",
+              "name": "Рулоны ткани",
+              "orientation": "left",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 784,
+              "y": 976
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/hoshi-room-open-print-box.furniture",
+              "depthOffset": 0,
+              "id": "furniture-64",
+              "name": "Открытая коробка с фото",
+              "orientation": "front",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 592,
+              "y": 1072
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/travel-case.furniture",
+              "depthOffset": 0,
+              "id": "furniture-66",
+              "name": "Старый чемодан",
+              "orientation": "front",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 624,
+              "y": 1040
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/photo-desk.furniture",
+              "depthOffset": 0,
+              "id": "furniture-68",
+              "name": "Стол со снимками",
+              "orientation": "front",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 528,
+              "y": 1072
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/hoshi-room-wall-lantern.furniture",
+              "depthOffset": -32,
+              "id": "furniture-70",
+              "name": "Настенный фонарь",
+              "orientation": "front",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 528,
+              "y": 800
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/hoshi-room-tool-rail.furniture",
+              "depthOffset": -32,
+              "id": "furniture-71",
+              "name": "Планка с инструментами",
+              "orientation": "front",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 656,
+              "y": 800
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/hoshi-room-corner-web.furniture",
+              "depthOffset": -32,
+              "id": "furniture-72",
+              "name": "Угловая паутина",
+              "orientation": "front",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 768,
+              "y": 800
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/hoshi-room-corner-web.furniture",
+              "depthOffset": -32,
+              "id": "furniture-73",
+              "name": "Угловая паутина",
+              "orientation": "left",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 880,
+              "y": 944
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/hoshi-room-corner-web.furniture",
+              "depthOffset": -32,
+              "id": "furniture-74",
+              "name": "Угловая паутина",
+              "orientation": "front",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 448,
+              "y": 976
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/hoshi-room-bedside-photos.furniture",
+              "depthOffset": -16,
+              "id": "furniture-75",
+              "name": "Два снимка у кровати",
+              "orientation": "front",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 432,
+              "y": 804
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/waiting-bench.furniture",
+              "depthOffset": 0,
+              "id": "furniture-90",
+              "name": "Скамья",
+              "orientation": "front",
+              "overhead": false,
+              "solid": true,
+              "type": "Furniture",
+              "x": 592,
+              "y": 736
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/waiting-bench.furniture",
+              "depthOffset": 0,
+              "id": "furniture-92",
+              "name": "Скамья",
+              "orientation": "front",
+              "overhead": false,
+              "solid": true,
+              "type": "Furniture",
+              "x": 928,
+              "y": 736
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/floor-clock-narrow.furniture",
+              "depthOffset": 0,
+              "id": "furniture-94",
+              "name": "Узкие напольные часы",
+              "orientation": "front",
+              "overhead": false,
+              "solid": true,
+              "type": "Furniture",
+              "x": 1136,
+              "y": 736
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/hoshi-gallery-photo.furniture",
+              "depthOffset": -16,
+              "id": "furniture-96",
+              "name": "Фотографии Хоши",
+              "orientation": "window",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 496,
+              "y": 710
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/hoshi-gallery-photo.furniture",
+              "depthOffset": -16,
+              "id": "furniture-97",
+              "name": "Фотографии Хоши",
+              "orientation": "cups",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 564,
+              "y": 711
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/hoshi-gallery-photo.furniture",
+              "depthOffset": -16,
+              "id": "furniture-98",
+              "name": "Фотографии Хоши",
+              "orientation": "lamp",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 640,
+              "y": 710
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/hoshi-gallery-photo.furniture",
+              "depthOffset": -16,
+              "id": "furniture-99",
+              "name": "Фотографии Хоши",
+              "orientation": "folds",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 704,
+              "y": 713
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/hoshi-gallery-photo.furniture",
+              "depthOffset": -16,
+              "id": "furniture-100",
+              "name": "Фотографии Хоши",
+              "orientation": "lamp",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 768,
+              "y": 710
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/hoshi-gallery-photo.furniture",
+              "depthOffset": -16,
+              "id": "furniture-101",
+              "name": "Фотографии Хоши",
+              "orientation": "folds",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 824,
+              "y": 711
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/hoshi-gallery-photo.furniture",
+              "depthOffset": -16,
+              "id": "furniture-102",
+              "name": "Фотографии Хоши",
+              "orientation": "crop",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 941,
+              "y": 537
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/hoshi-gallery-photo.furniture",
+              "depthOffset": -16,
+              "id": "furniture-103",
+              "name": "Фотографии Хоши",
+              "orientation": "crop",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 955,
+              "y": 534
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/hoshi-gallery-photo.furniture",
+              "depthOffset": -16,
+              "id": "furniture-104",
+              "name": "Фотографии Хоши",
+              "orientation": "flash",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 944,
+              "y": 534
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/hoshi-gallery-photo.furniture",
+              "depthOffset": -16,
+              "id": "furniture-105",
+              "name": "Фотографии Хоши",
+              "orientation": "crop",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 984,
+              "y": 537
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/hoshi-gallery-photo.furniture",
+              "depthOffset": -32,
+              "id": "furniture-106",
+              "name": "Фотографии Хоши",
+              "orientation": "copies",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 1024,
+              "y": 528
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/hoshi-gallery-photo.furniture",
+              "depthOffset": -32,
+              "id": "furniture-107",
+              "name": "Фотографии Хоши",
+              "orientation": "copies",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 1072,
+              "y": 706
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/hoshi-gallery-photo.furniture",
+              "depthOffset": -16,
+              "id": "furniture-108",
+              "name": "Фотографии Хоши",
+              "orientation": "flash",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 1120,
+              "y": 708
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/hoshi-gallery-photo.furniture",
+              "depthOffset": -32,
+              "id": "furniture-109",
+              "name": "Фотографии Хоши",
+              "orientation": "copies",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 1408.0,
+              "y": 896.0
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/hoshi-gallery-photo.furniture",
+              "depthOffset": -32,
+              "id": "furniture-110",
+              "name": "Фотографии Хоши",
+              "orientation": "afterimage",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 1200,
+              "y": 703
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/hoshi-gallery-photo.furniture",
+              "depthOffset": -32,
+              "id": "furniture-111",
+              "name": "Фотографии Хоши",
+              "orientation": "copies",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 1240,
+              "y": 708
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/hoshi-gallery-photo.furniture",
+              "depthOffset": -32,
+              "id": "furniture-112",
+              "name": "Фотографии Хоши",
+              "orientation": "afterimage",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 1344.0,
+              "y": 896.0
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/hoshi-gallery-photo.furniture",
+              "depthOffset": -32,
+              "id": "furniture-113",
+              "name": "Фотографии Хоши",
+              "orientation": "afterimage",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 1456.0,
+              "y": 704.0
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/hoshi-gallery-photo.furniture",
+              "depthOffset": -32,
+              "id": "furniture-114",
+              "name": "Фотографии Хоши",
+              "orientation": "afterimage",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 1568.0,
+              "y": 704.0
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/single-bed.furniture",
+              "depthOffset": 0,
+              "id": "furniture-126",
+              "name": "Односпальная кровать",
+              "orientation": "front",
+              "overhead": false,
+              "solid": true,
+              "type": "Furniture",
+              "x": 688,
+              "y": 1264
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/rolltop.furniture",
+              "depthOffset": 0,
+              "id": "furniture-128",
+              "name": "Письменный стол",
+              "orientation": "front",
+              "overhead": false,
+              "solid": true,
+              "type": "Furniture",
+              "x": 720,
+              "y": 1344
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/archive-shelf.furniture",
+              "depthOffset": 0,
+              "id": "furniture-130",
+              "name": "Архивная секция",
+              "orientation": "front",
+              "overhead": false,
+              "solid": true,
+              "type": "Furniture",
+              "x": 720,
+              "y": 1248
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/waiting-bench.furniture",
+              "depthOffset": 0,
+              "id": "furniture-132",
+              "name": "Скамья",
+              "orientation": "front",
+              "overhead": false,
+              "solid": true,
+              "type": "Furniture",
+              "x": 848,
+              "y": 1344
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/card-index.furniture",
+              "depthOffset": 0,
+              "id": "furniture-134",
+              "name": "Картотека",
+              "orientation": "front",
+              "overhead": false,
+              "solid": true,
+              "type": "Furniture",
+              "x": 832,
+              "y": 1328
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/single-bed.furniture",
+              "depthOffset": 0,
+              "id": "furniture-139",
+              "name": "Односпальная кровать",
+              "orientation": "front",
+              "overhead": false,
+              "solid": true,
+              "type": "Furniture",
+              "x": 1120,
+              "y": 1360
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/pantry.furniture",
+              "depthOffset": 0,
+              "id": "furniture-141",
+              "name": "Полка для припасов",
+              "orientation": "front",
+              "overhead": false,
+              "solid": true,
+              "type": "Furniture",
+              "x": 1248,
+              "y": 1328
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/rolltop.furniture",
+              "depthOffset": 0,
+              "id": "furniture-143",
+              "name": "Письменный стол",
+              "orientation": "front",
+              "overhead": false,
+              "solid": true,
+              "type": "Furniture",
+              "x": 1328,
+              "y": 1376
+            },
+            {
+              "asset": "Assets/Furniture/Legacy-Props/attic-stairs-central-down-ba13abe560.furniture",
+              "depthOffset": -129,
+              "id": "furniture-175",
+              "name": "Down to the ground floor",
+              "orientation": "front",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 944,
+              "y": 784
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/med-recovery-bed.furniture",
+              "depthOffset": 0,
+              "id": "furniture-226",
+              "name": "Палатная койка",
+              "orientation": "front",
+              "overhead": false,
+              "solid": true,
+              "type": "Furniture",
+              "x": 1504,
+              "y": 848
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/med-recovery-bed.furniture",
+              "depthOffset": 0,
+              "id": "furniture-228",
+              "name": "Палатная койка",
+              "orientation": "front",
+              "overhead": false,
+              "solid": true,
+              "type": "Furniture",
+              "x": 1632,
+              "y": 848
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/counter.furniture",
+              "depthOffset": 0,
+              "id": "furniture-230",
+              "name": "Разделочный стол у стены",
+              "orientation": "front",
+              "overhead": false,
+              "solid": true,
+              "type": "Furniture",
+              "x": 1552,
+              "y": 912
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/card-index.furniture",
+              "depthOffset": 0,
+              "id": "furniture-232",
+              "name": "Картотека",
+              "orientation": "front",
+              "overhead": false,
+              "solid": true,
+              "type": "Furniture",
+              "x": 1696,
+              "y": 912
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/clinical-iv-stand.furniture",
+              "depthOffset": 0,
+              "id": "furniture-234",
+              "name": "Стойка для капельницы",
+              "orientation": "front",
+              "overhead": false,
+              "solid": true,
+              "type": "Furniture",
+              "x": 1536,
+              "y": 848
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/med-bedside-table.furniture",
+              "depthOffset": 0,
+              "id": "furniture-236",
+              "name": "Прикроватная тумба",
+              "orientation": "front",
+              "overhead": false,
+              "solid": true,
+              "type": "Furniture",
+              "x": 1536,
+              "y": 864
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/med-bed-services.furniture",
+              "depthOffset": -16,
+              "id": "furniture-238",
+              "name": "Панель над койкой",
+              "orientation": "2x1",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 1520,
+              "y": 800
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/mirror.furniture",
+              "depthOffset": -32,
+              "id": "furniture-239",
+              "name": "Зеркало",
+              "orientation": "2x2_intact",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 1664,
+              "y": 800
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/operating-table.furniture",
+              "depthOffset": 0,
+              "id": "furniture-243",
+              "name": "Операционный стол",
+              "orientation": "front",
+              "overhead": false,
+              "solid": true,
+              "type": "Furniture",
+              "x": 1200.0,
+              "y": 848.0
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/clinical-cabinet.furniture",
+              "depthOffset": 0,
+              "id": "furniture-245",
+              "name": "Шкаф для стерильных материалов",
+              "orientation": "front",
+              "overhead": false,
+              "solid": true,
+              "type": "Furniture",
+              "x": 1120.0,
+              "y": 832.0
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/clinical-scrub-sink.furniture",
+              "depthOffset": 0,
+              "id": "furniture-247",
+              "name": "Мойка для рук",
+              "orientation": "front",
+              "overhead": false,
+              "solid": true,
+              "type": "Furniture",
+              "x": 1296.0,
+              "y": 912.0
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/clinical-iv-stand.furniture",
+              "depthOffset": 0,
+              "id": "furniture-249",
+              "name": "Стойка для капельницы",
+              "orientation": "front",
+              "overhead": false,
+              "solid": true,
+              "type": "Furniture",
+              "x": 1248.0,
+              "y": 848.0
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/clinical-trolley.furniture",
+              "depthOffset": 0,
+              "id": "furniture-251",
+              "name": "Тележка с инструментами",
+              "orientation": "front",
+              "overhead": false,
+              "solid": true,
+              "type": "Furniture",
+              "x": 1120.0,
+              "y": 880.0
+            },
+            {
+              "asset": "Assets/Furniture/Floor-Decor/clinical-mat.furniture",
+              "depthOffset": -17,
+              "id": "furniture-253",
+              "name": "Резиновый коврик",
+              "orientation": "front",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 1120.0,
+              "y": 896.0
+            },
+            {
+              "asset": "Assets/Furniture/Floor-Decor/clinical-drain.furniture",
+              "depthOffset": -17,
+              "id": "furniture-254",
+              "name": "Напольный слив",
+              "orientation": "front",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 1280.0,
+              "y": 928.0
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/clinical-xray-viewer.furniture",
+              "depthOffset": -32,
+              "id": "furniture-255",
+              "name": "Панель для рентгеновских снимков",
+              "orientation": "3x2",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 1152.0,
+              "y": 800.0
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/clinical-chart.furniture",
+              "depthOffset": -16,
+              "id": "furniture-256",
+              "name": "Карта пациента",
+              "orientation": "1x1",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 1248.0,
+              "y": 800.0
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/clinical-oxygen-panel.furniture",
+              "depthOffset": -16,
+              "id": "furniture-257",
+              "name": "Настенная панель с разъёмами",
+              "orientation": "2x1",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 1440.0,
+              "y": 800.0
+            },
+            {
+              "asset": "Assets/Furniture/Ceiling-Decor/clinical-surgical-light.furniture",
+              "depthOffset": 0,
+              "id": "furniture-258",
+              "name": "Операционный светильник",
+              "orientation": "2x2",
+              "overhead": true,
+              "solid": false,
+              "type": "Furniture",
+              "x": 1200.0,
+              "y": 800.0
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/med-cage-sconce.furniture",
+              "depthOffset": -16,
+              "id": "furniture-259",
+              "name": "Бра в защитной решётке",
+              "orientation": "1x1",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 1280.0,
+              "y": 800.0
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/med-dial-phone.furniture",
+              "depthOffset": -32,
+              "id": "furniture-260",
+              "name": "Настенный телефон",
+              "orientation": "2x2",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 1296.0,
+              "y": 800.0
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/med-linen-rack.furniture",
+              "depthOffset": 0,
+              "id": "furniture-270",
+              "name": "Стеллаж с бельём и футляром",
+              "orientation": "front",
+              "overhead": false,
+              "solid": true,
+              "type": "Furniture",
+              "x": 1408.0,
+              "y": 736.0
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/med-preop-locker.furniture",
+              "depthOffset": 0,
+              "id": "furniture-272",
+              "name": "Санитарный шкаф",
+              "orientation": "front",
+              "overhead": false,
+              "solid": true,
+              "type": "Furniture",
+              "x": 1472.0,
+              "y": 832.0
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/med-mask-box.furniture",
+              "depthOffset": -32,
+              "id": "furniture-274",
+              "name": "Диспенсер масок",
+              "orientation": "1x2",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 1328.0,
+              "y": 704.0
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/med-glove-box.furniture",
+              "depthOffset": -32,
+              "id": "furniture-275",
+              "name": "Диспенсер перчаток",
+              "orientation": "1x2",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 1312,
+              "y": 704
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/med-towel-rail.furniture",
+              "depthOffset": -16,
+              "id": "furniture-276",
+              "name": "Держатель с полотенцами",
+              "orientation": "2x1",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 1504,
+              "y": 704
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/med-wall-basin.furniture",
+              "depthOffset": -32,
+              "id": "furniture-277",
+              "name": "Подвесная раковина",
+              "orientation": "2x2",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 1328.0,
+              "y": 800.0
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/single-bed.furniture",
+              "depthOffset": 0,
+              "id": "furniture-281",
+              "name": "Односпальная кровать",
+              "orientation": "front",
+              "overhead": false,
+              "solid": true,
+              "type": "Furniture",
+              "x": 928,
+              "y": 544
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/guest-book.furniture",
+              "depthOffset": 0,
+              "id": "furniture-283",
+              "name": "Консоль с гостевой книгой",
+              "orientation": "front",
+              "overhead": false,
+              "solid": true,
+              "type": "Furniture",
+              "x": 816,
+              "y": 544
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/waiting-bench.furniture",
+              "depthOffset": 0,
+              "id": "furniture-285",
+              "name": "Скамья",
+              "orientation": "front",
+              "overhead": false,
+              "solid": true,
+              "type": "Furniture",
+              "x": 976,
+              "y": 592
+            },
+            {
+              "asset": "Assets/Furniture/Legacy-Props/courtyard-library-radio-c09fd0924c.furniture",
+              "depthOffset": -32,
+              "id": "furniture-287",
+              "name": "Рация в креплении",
+              "orientation": "front",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 992,
+              "y": 512
+            },
+            {
+              "asset": "Assets/Furniture/Legacy-Props/courtyard-library-radio-dock-59447dc9df.furniture",
+              "depthOffset": -32,
+              "id": "furniture-288",
+              "name": "Пустое крепление рации",
+              "orientation": "front",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 992,
+              "y": 512
+            },
+            {
+              "asset": "Assets/Furniture/Floor-Decor/mari-room-wine-rug.furniture",
+              "depthOffset": -65,
+              "id": "furniture-294",
+              "name": "Бордовый ковёр",
+              "orientation": "front",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 1264,
+              "y": 1200
+            },
+            {
+              "asset": "Assets/Furniture/Floor-Decor/mari-room-blue-rug.furniture",
+              "depthOffset": -65,
+              "id": "furniture-295",
+              "name": "Синий ковёр",
+              "orientation": "front",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 1440,
+              "y": 1200
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/mari-room-card-cabinet.furniture",
+              "depthOffset": 0,
+              "id": "furniture-296",
+              "name": "Шкафчик для колод",
+              "orientation": "front",
+              "overhead": false,
+              "solid": true,
+              "type": "Furniture",
+              "x": 1296,
+              "y": 1152
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/mari-room-card-table.furniture",
+              "depthOffset": 0,
+              "id": "furniture-298",
+              "name": "Карточный стол с лампой и фишками",
+              "orientation": "front",
+              "overhead": false,
+              "solid": true,
+              "type": "Furniture",
+              "x": 1312,
+              "y": 1200
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/mari-room-chair-rose.furniture",
+              "depthOffset": 0,
+              "id": "furniture-300",
+              "name": "Стул с бордовой обивкой",
+              "orientation": "left",
+              "overhead": false,
+              "solid": true,
+              "type": "Furniture",
+              "x": 1296,
+              "y": 1216
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/mari-room-chair-slate.furniture",
+              "depthOffset": 0,
+              "id": "furniture-302",
+              "name": "Стул с синей обивкой",
+              "orientation": "front",
+              "overhead": false,
+              "solid": true,
+              "type": "Furniture",
+              "x": 1344,
+              "y": 1184
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/mari-room-rose-vase-stand.furniture",
+              "depthOffset": 0,
+              "id": "furniture-304",
+              "name": "Напольная ваза с розами",
+              "orientation": "front",
+              "overhead": false,
+              "solid": true,
+              "type": "Furniture",
+              "x": 1264,
+              "y": 1168
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/mari-room-blue-bed.furniture",
+              "depthOffset": 0,
+              "id": "furniture-306",
+              "name": "Резная двуспальная кровать",
+              "orientation": "front",
+              "overhead": false,
+              "solid": true,
+              "type": "Furniture",
+              "x": 1456,
+              "y": 1200
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/mari-room-nightstand.furniture",
+              "depthOffset": 0,
+              "id": "furniture-308",
+              "name": "Прикроватная тумба",
+              "orientation": "front",
+              "overhead": false,
+              "solid": true,
+              "type": "Furniture",
+              "x": 1504,
+              "y": 1200
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/mari-room-reading-chair.furniture",
+              "depthOffset": 0,
+              "id": "furniture-310",
+              "name": "Кресло для чтения с пледом",
+              "orientation": "left",
+              "overhead": false,
+              "solid": true,
+              "type": "Furniture",
+              "x": 1472,
+              "y": 1264
+            },
+            {
+              "asset": "Assets/Furniture/Furniture/mari-room-reading-table.furniture",
+              "depthOffset": 0,
+              "id": "furniture-312",
+              "name": "Круглый столик с чашкой и книгой",
+              "orientation": "front",
+              "overhead": false,
+              "solid": true,
+              "type": "Furniture",
+              "x": 1440,
+              "y": 1264
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/mari-room-brass-sconce.furniture",
+              "depthOffset": -16,
+              "id": "furniture-314",
+              "name": "Латунное бра, зажжено",
+              "orientation": "front",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 1280,
+              "y": 976
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/mari-room-rose-herbarium.furniture",
+              "depthOffset": -32,
+              "id": "furniture-315",
+              "name": "Гербарий роз под стеклом",
+              "orientation": "front",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 1312,
+              "y": 976
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/mari-room-brass-sconce.furniture",
+              "depthOffset": -16,
+              "id": "furniture-316",
+              "name": "Латунное бра, зажжено",
+              "orientation": "front",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 1488,
+              "y": 976
+            },
+            {
+              "asset": "Assets/Furniture/Wall-Decor/mari-room-blue-window.furniture",
+              "depthOffset": -48,
+              "id": "furniture-317",
+              "name": "Окно с голубым стеклом",
+              "orientation": "left",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 1536,
+              "y": 1040
+            },
+            {
+              "asset": "Assets/Furniture/Legacy-Props/with-key-front-704b26c003.furniture",
+              "depthOffset": 0,
+              "id": "furniture-318",
+              "name": "Каменный ворон",
+              "orientation": "front",
+              "overhead": false,
+              "overlayAsset": "Assets/Mansion/Props/Sprites/objects/mari_raven/eyes/front.png",
+              "solid": false,
+              "type": "Furniture",
+              "x": 1406,
+              "y": 1136
+            },
+            {
+              "asset": "Assets/Furniture/Legacy-Props/without-key-front-6d8539222b.furniture",
+              "depthOffset": 0,
+              "id": "furniture-320",
+              "name": "Каменный ворон без ключа",
+              "orientation": "front",
+              "overhead": false,
+              "overlayAsset": "Assets/Mansion/Props/Sprites/objects/mari_raven/eyes/front.png",
+              "solid": false,
+              "type": "Furniture",
+              "x": 1406,
+              "y": 1136
+            },
+            {
+              "asset": "Assets/Furniture/Legacy-Props/hall-atrium-projection-6594af27a4.furniture",
+              "depthOffset": -500,
+              "id": "furniture-337",
+              "name": "Холл этажом ниже",
+              "orientation": "front",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 896,
+              "y": 832
+            },
+            {
+              "asset": "Assets/Furniture/Legacy-Props/hall-atrium-railing-f7c7949ee2.furniture",
+              "depthOffset": -1,
+              "id": "furniture-338",
+              "name": "Перила галереи",
+              "orientation": "front",
+              "overhead": false,
+              "solid": false,
+              "type": "Furniture",
+              "x": 896,
+              "y": 1135
+            }
+          ],
+          "id": "furniture",
+          "name": "Мебель и декор",
+          "type": "Group"
+        },
+        {
+          "children": [
+            {
+              "color": "#eac291",
+              "enabled": true,
+              "id": "light-76",
+              "intensity": 0.46799999999999997,
+              "name": "workshop_light_0",
+              "radius": 58,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 536,
+              "y": 818
+            },
+            {
+              "color": "#b89585",
+              "enabled": true,
+              "id": "light-77",
+              "intensity": 0.414,
+              "name": "workshop_light_1",
+              "radius": 44,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 546,
+              "y": 1077
+            },
+            {
+              "color": "#c8aa9b",
+              "enabled": true,
+              "id": "light-78",
+              "intensity": 0.378,
+              "name": "workshop_light_2",
+              "radius": 58,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 731,
+              "y": 893
+            },
+            {
+              "color": "#ac9fbc",
+              "enabled": true,
+              "id": "light-79",
+              "intensity": 0.38880000000000003,
+              "name": "workshop_light_3",
+              "radius": 50,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 765,
+              "y": 998
+            },
+            {
+              "color": "#dbc4ac",
+              "enabled": true,
+              "id": "light-83",
+              "intensity": 0.7739999999999999,
+              "name": "upper_west_stairs_landing",
+              "radius": 70,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 602,
+              "y": 964
+            },
+            {
+              "color": "#f5c98d",
+              "enabled": true,
+              "id": "light-86",
+              "intensity": 0.828,
+              "name": "hoshi_workbench",
+              "radius": 68,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 696,
+              "y": 861
+            },
+            {
+              "color": "#eac4a8",
+              "enabled": true,
+              "id": "light-89",
+              "intensity": 0.756,
+              "name": "hoshi_bed",
+              "radius": 65,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 486,
+              "y": 861
+            },
+            {
+              "color": "#e0b492",
+              "enabled": true,
+              "id": "light-115",
+              "intensity": 0.44279999999999997,
+              "name": "upper_gallery_light_0",
+              "radius": 58,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 536,
+              "y": 734
+            },
+            {
+              "color": "#d5a28d",
+              "enabled": true,
+              "id": "light-116",
+              "intensity": 0.378,
+              "name": "upper_gallery_light_1",
+              "radius": 57,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 648,
+              "y": 742
+            },
+            {
+              "color": "#d2a093",
+              "enabled": true,
+              "id": "light-117",
+              "intensity": 0.324,
+              "name": "upper_gallery_light_2",
+              "radius": 59,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 760,
+              "y": 730
+            },
+            {
+              "color": "#ce8fa3",
+              "enabled": true,
+              "id": "light-118",
+              "intensity": 0.414,
+              "name": "upper_gallery_light_3",
+              "radius": 63,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 880,
+              "y": 730
+            },
+            {
+              "color": "#b3678b",
+              "enabled": true,
+              "id": "light-119",
+              "intensity": 0.36,
+              "name": "upper_gallery_light_4",
+              "radius": 66,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 1008,
+              "y": 730
+            },
+            {
+              "color": "#b9759c",
+              "enabled": true,
+              "id": "light-120",
+              "intensity": 0.378,
+              "name": "upper_gallery_light_5",
+              "radius": 59,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 1119,
+              "y": 626
+            },
+            {
+              "color": "#c3f5f9",
+              "enabled": true,
+              "id": "light-121",
+              "intensity": 0.36,
+              "name": "upper_gallery_light_6",
+              "radius": 64,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 1248,
+              "y": 725
+            },
+            {
+              "color": "#c8f8fc",
+              "edge_softness": 100,
+              "enabled": true,
+              "id": "light-122",
+              "intensity": 0.36,
+              "name": "upper_gallery_light_7",
+              "radius": 100,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 1415.0,
+              "y": 834.0
+            },
+            {
+              "color": "#f3c387",
+              "enabled": true,
+              "id": "light-123",
+              "intensity": 0.5184,
+              "name": "upper_gallery_light_8",
+              "radius": 43,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 1472,
+              "y": 1083
+            },
+            {
+              "color": "#a5a9c2",
+              "enabled": true,
+              "id": "light-124",
+              "intensity": 0.41759999999999997,
+              "name": "upper_landing_light_0",
+              "radius": 48,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 738,
+              "y": 1181
+            },
+            {
+              "color": "#b5aaa6",
+              "enabled": true,
+              "id": "light-125",
+              "intensity": 0.4032,
+              "name": "upper_landing_light_1",
+              "radius": 49,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 854,
+              "y": 1181
+            },
+            {
+              "color": "#c8aa9a",
+              "enabled": true,
+              "id": "light-136",
+              "intensity": 0.40679999999999994,
+              "name": "upper_southwest_light_0",
+              "radius": 59,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 784,
+              "y": 1304
+            },
+            {
+              "color": "#91a7bc",
+              "enabled": true,
+              "id": "light-137",
+              "intensity": 0.3816,
+              "name": "upper_southwest_light_1",
+              "radius": 52,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 964,
+              "y": 1312
+            },
+            {
+              "color": "#b4a1b5",
+              "enabled": true,
+              "id": "light-145",
+              "intensity": 0.396,
+              "name": "upper_west_room_light_0",
+              "radius": 54,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 1180,
+              "y": 1368
+            },
+            {
+              "color": "#c6aa91",
+              "enabled": true,
+              "id": "light-146",
+              "intensity": 0.41039999999999993,
+              "name": "upper_west_room_light_1",
+              "radius": 60,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 1347,
+              "y": 1397
+            },
+            {
+              "color": "#c2af9c",
+              "enabled": true,
+              "id": "light-147",
+              "intensity": 0.396,
+              "name": "upper_gallery_entry_light_0",
+              "radius": 47,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 1496,
+              "y": 1131
+            },
+            {
+              "color": "#c2af9c",
+              "enabled": true,
+              "id": "light-148",
+              "intensity": 0.396,
+              "name": "upper_gallery_entry_light_1",
+              "radius": 47,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 1496,
+              "y": 1243
+            },
+            {
+              "color": "#b2ccc7",
+              "enabled": true,
+              "id": "light-240",
+              "intensity": 0.49679999999999996,
+              "name": "wardrobe_light_0",
+              "radius": 65,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 1590,
+              "y": 870
+            },
+            {
+              "color": "#dec29b",
+              "enabled": true,
+              "id": "light-241",
+              "intensity": 0.522,
+              "name": "wardrobe_light_1",
+              "radius": 66,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 1600,
+              "y": 869
+            },
+            {
+              "angle": 90.0,
+              "castsShadows": true,
+              "color": "#ff0000",
+              "edge_softness": 86,
+              "enabled": true,
+              "id": "light-242",
+              "intensity": 1.0,
+              "name": "wardrobe_light_2",
+              "radius": 42.0,
+              "radius_y": 42.0,
+              "shape": "point",
+              "softness": 2.0,
+              "type": "Light2D",
+              "x": 1287.0,
+              "y": 832.0
+            },
+            {
+              "color": "#ffc0a2",
+              "enabled": true,
+              "id": "light-262",
+              "intensity": 0.5579999999999999,
+              "name": "operating_payphone",
+              "radius": 48,
+              "radius_y": 48,
+              "shadow_origin_y": 1098,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 1380,
+              "y": 1069
+            },
+            {
+              "color": "#c9f8fc",
+              "edge_softness": 100,
+              "enabled": true,
+              "id": "light-263",
+              "intensity": 0.36,
+              "name": "archive_light_0",
+              "radius": 100,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 1313.0,
+              "y": 824.0
+            },
+            {
+              "color": "#aed3ce",
+              "enabled": true,
+              "id": "light-264",
+              "intensity": 0.504,
+              "name": "archive_light_1",
+              "radius": 46,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 1448,
+              "y": 1092
+            },
+            {
+              "color": "#91bfaf",
+              "enabled": true,
+              "id": "light-265",
+              "intensity": 0.34199999999999997,
+              "name": "archive_light_2",
+              "radius": 40,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 1432,
+              "y": 1034
+            },
+            {
+              "color": "#c8bfaa",
+              "enabled": true,
+              "id": "light-266",
+              "intensity": 0.20879999999999999,
+              "name": "archive_light_3",
+              "radius": 29,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 1320,
+              "y": 1076
+            },
+            {
+              "color": "#c2f4f7",
+              "enabled": true,
+              "id": "light-278",
+              "intensity": 0.36,
+              "name": "archive_anteroom_light_0",
+              "radius": 64,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 1316.0,
+              "y": 728.0
+            },
+            {
+              "color": "#b9c9b3",
+              "enabled": true,
+              "id": "light-279",
+              "intensity": 0.36,
+              "name": "archive_anteroom_light_1",
+              "radius": 64,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 1153,
+              "y": 722
+            },
+            {
+              "color": "#c5f8fb",
+              "enabled": true,
+              "id": "light-280",
+              "intensity": 0.36,
+              "name": "archive_anteroom_light_2",
+              "radius": 64,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 1397,
+              "y": 727
+            },
+            {
+              "color": "#ffd19d",
+              "enabled": true,
+              "id": "light-290",
+              "intensity": 0.5579999999999999,
+              "name": "library_radio",
+              "radius": 48,
+              "radius_y": 48,
+              "shadow_origin_y": 547,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 1015,
+              "y": 526
+            },
+            {
+              "color": "#a5a4c4",
+              "enabled": true,
+              "id": "light-291",
+              "intensity": 0.41039999999999993,
+              "name": "upper_bedroom_light_0",
+              "radius": 52,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 816,
+              "y": 570
+            },
+            {
+              "color": "#bc9f94",
+              "enabled": true,
+              "id": "light-292",
+              "intensity": 0.396,
+              "name": "upper_bedroom_light_1",
+              "radius": 49,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 947,
+              "y": 579
+            },
+            {
+              "color": "#e4ad85",
+              "enabled": true,
+              "id": "light-321",
+              "intensity": 0.3348,
+              "name": "upper_east_landing_light_0",
+              "radius": 49,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 1370,
+              "y": 1130
+            },
+            {
+              "color": "#f1bc8d",
+              "enabled": true,
+              "id": "light-322",
+              "intensity": 0.46799999999999997,
+              "name": "upper_east_landing_light_1",
+              "radius": 62,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 1386,
+              "y": 1208
+            },
+            {
+              "color": "#dcb193",
+              "enabled": true,
+              "id": "light-323",
+              "intensity": 0.34919999999999995,
+              "name": "upper_east_landing_light_2",
+              "radius": 47,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 1574,
+              "y": 1139
+            },
+            {
+              "color": "#95b8d5",
+              "enabled": true,
+              "id": "light-324",
+              "intensity": 0.44639999999999996,
+              "name": "upper_east_landing_light_3",
+              "radius": 62,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 1589,
+              "y": 1250
+            },
+            {
+              "color": "#c2a983",
+              "enabled": true,
+              "id": "light-325",
+              "intensity": 0.36,
+              "name": "upper_east_landing_light_4",
+              "radius": 61,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 1456,
+              "y": 1320
+            },
+            {
+              "color": "#ffb41f",
+              "edge_softness": 86,
+              "enabled": true,
+              "id": "light-335",
+              "intensity": 0.36,
+              "name": "Средний",
+              "radius": 56,
+              "radius_y": 56,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 1405,
+              "y": 1025
+            },
+            {
+              "color": "#9ee7fb",
+              "edge_softness": 100,
+              "enabled": true,
+              "id": "light-336",
+              "intensity": 0.36,
+              "name": "Средний",
+              "radius": 100,
+              "radius_y": 100,
+              "shape": "point",
+              "type": "Light2D",
+              "x": 1167.0,
+              "y": 822.0
+            }
+          ],
+          "id": "lighting",
+          "name": "Освещение",
+          "type": "Group"
+        },
+        {
+          "children": [
+            {
+              "asset": "Assets/Mansion/Locations/Courtyard/paneled_h_48x32.png",
+              "height": 32,
+              "id": "upper_gallery_bedroom",
+              "name": "Inspect the door · upper_gallery_bedroom",
+              "open": false,
+              "openAsset": "Assets/Mansion/Locations/Courtyard/open_h_48x32.png",
+              "openWhen": {
+                "name": "kitchen_restored",
+                "scope": "game"
+              },
+              "spriteRise": 0,
+              "type": "Door2D",
+              "width": 48,
+              "x": 784,
+              "y": 704
+            },
+            {
+              "asset": "Assets/Mansion/Locations/Courtyard/paneled_h_48x32.png",
+              "height": 32,
+              "id": "operating_anteroom",
+              "name": "Inspect the passage · operating_anteroom",
+              "open": false,
+              "openAsset": "Assets/Mansion/Locations/Courtyard/open_h_48x32.png",
+              "openWhen": {
+                "name": "payphone_answered",
+                "scope": "game"
+              },
+              "spriteRise": 0,
+              "type": "Door2D",
+              "width": 48,
+              "x": 1392,
+              "y": 800
+            },
+            {
+              "asset": "Assets/Mansion/Locations/Courtyard/paneled_h_48x32.png",
+              "height": 32,
+              "id": "upper_workshop_west_room",
+              "name": "Inspect the door · upper_workshop_west_room",
+              "open": false,
+              "openAsset": "Assets/Mansion/Locations/Courtyard/open_h_48x32.png",
+              "openWhen": {
+                "name": "kitchen_restored",
+                "scope": "game"
+              },
+              "spriteRise": 0,
+              "type": "Door2D",
+              "width": 48,
+              "x": 768,
+              "y": 1120
+            },
+            {
+              "asset": "Assets/Mansion/Locations/Courtyard/paneled_h_48x32.png",
+              "height": 32,
+              "id": "upper_mari_bridge",
+              "name": "Inspect the door · upper_mari_bridge",
+              "open": false,
+              "openAsset": "Assets/Mansion/Locations/Courtyard/open_h_48x32.png",
+              "openWhen": {
+                "name": "kitchen_restored",
+                "scope": "game"
+              },
+              "spriteRise": 0,
+              "type": "Door2D",
+              "width": 48,
+              "x": 1136,
+              "y": 1120
+            },
+            {
+              "asset": "Assets/Mansion/Locations/Courtyard/paneled_h_48x32.png",
+              "height": 32,
+              "id": "upper_landing_southwest",
+              "name": "Inspect the door · upper_landing_southwest",
+              "open": false,
+              "openAsset": "Assets/Mansion/Locations/Courtyard/open_h_48x32.png",
+              "spriteRise": 0,
+              "type": "Door2D",
+              "width": 48,
+              "x": 816,
+              "y": 1216
+            }
+          ],
+          "id": "doors",
+          "name": "Двери",
+          "type": "Group"
+        },
+        {
+          "children": [
+            {
+              "depthOffset": -19,
+              "height": 64,
+              "id": "hoshi_upstairs",
+              "name": "Hoshi",
+              "on_interaction": [
+                {
+                  "target": "novel-hoshi_upstairs",
+                  "type": "start_novel"
+                }
+              ],
+              "placeholder": false,
+              "reach": 24,
+              "type": "Interaction2D",
+              "width": 64,
+              "x": 614,
+              "y": 857,
+              "children": [
+                {
+                  "id": "hoshi_upstairs-map-portrait",
+                  "name": "Hoshi · портрет на карте",
+                  "type": "Interaction2D",
+                  "asset": "Assets/Visual-Novel/characters/hoshi/portraits/c02-quiet-reply.png",
+                  "x": 636,
+                  "y": 882,
+                  "width": 20,
+                  "height": 20,
+                  "depthOffset": 0
+                }
+              ]
+            },
+            {
+              "height": 6,
+              "id": "upper_west_stairs_landing",
+              "name": "Light the upper landing",
+              "on_interaction": [
+                {
+                  "target": "novel-upper_west_stairs_landing",
+                  "type": "start_novel"
+                }
+              ],
+              "placeholder": false,
+              "reach": 17,
+              "type": "Interaction2D",
+              "width": 6,
+              "x": 583,
+              "y": 961
+            },
+            {
+              "height": 6,
+              "id": "hoshi_workbench",
+              "name": "Restore Hoshi’s workbench",
+              "on_interaction": [
+                {
+                  "target": "novel-hoshi_workbench",
+                  "type": "start_novel"
+                }
+              ],
+              "placeholder": false,
+              "reach": 17,
+              "type": "Interaction2D",
+              "width": 6,
+              "x": 693,
+              "y": 871
+            },
+            {
+              "height": 6,
+              "id": "hoshi_bed",
+              "name": "Restore Hoshi’s bed",
+              "on_interaction": [
+                {
+                  "target": "novel-hoshi_bed",
+                  "type": "start_novel"
+                }
+              ],
+              "placeholder": false,
+              "reach": 17,
+              "type": "Interaction2D",
+              "width": 6,
+              "x": 506,
+              "y": 863
+            },
+            {
+              "depthOffset": -19,
+              "height": 64,
+              "id": "alpina_upstairs",
+              "name": "Alpina",
+              "on_interaction": [
+                {
+                  "target": "novel-alpina_upstairs",
+                  "type": "start_novel"
+                }
+              ],
+              "placeholder": false,
+              "reach": 24,
+              "type": "Interaction2D",
+              "width": 64,
+              "x": 776,
+              "y": 1272,
+              "children": [
+                {
+                  "id": "alpina_upstairs-map-portrait",
+                  "name": "Alpina · портрет на карте",
+                  "type": "Interaction2D",
+                  "asset": "Assets/Visual-Novel/characters/alpina/portraits/c02-skeptical-reply.png",
+                  "x": 798,
+                  "y": 1297,
+                  "width": 20,
+                  "height": 20,
+                  "depthOffset": 0
+                }
+              ]
+            },
+            {
+              "height": 6,
+              "id": "operating_payphone",
+              "label": "Снять трубку",
+              "name": "Alpina · phone",
+              "on_interaction": [
+                {
+                  "target": "novel-operating_payphone",
+                  "type": "start_novel"
+                }
+              ],
+              "placeholder": false,
+              "reach": 17,
+              "type": "Interaction2D",
+              "width": 6,
+              "x": 1325,
+              "y": 843
+            },
+            {
+              "height": 6,
+              "id": "operating_table",
+              "name": "Operating table",
+              "on_interaction": [
+                {
+                  "target": "novel-operating_table",
+                  "type": "start_novel"
+                }
+              ],
+              "placeholder": false,
+              "reach": 17,
+              "type": "Interaction2D",
+              "width": 6,
+              "x": 1233,
+              "y": 891
+            },
+            {
+              "height": 6,
+              "id": "clinical_chart",
+              "name": "Patient chart",
+              "on_interaction": [
+                {
+                  "target": "novel-clinical_chart",
+                  "type": "start_novel"
+                }
+              ],
+              "placeholder": false,
+              "reach": 17,
+              "type": "Interaction2D",
+              "width": 6,
+              "x": 1236,
+              "y": 836
+            },
+            {
+              "height": 6,
+              "id": "library_radio",
+              "name": "Answer and take the radio",
+              "on_interaction": [
+                {
+                  "type": "set_variable",
+                  "value": true,
+                  "variable": {
+                    "name": "carrying_radio",
+                    "scope": "game"
+                  }
+                },
+                {
+                  "target": "alpina_contact",
+                  "type": "start_novel"
+                }
+              ],
+              "placeholder": false,
+              "reach": 17,
+              "require": {
+                "name": "payphone_answered",
+                "scope": "game"
+              },
+              "type": "Interaction2D",
+              "width": 6,
+              "x": 1005,
+              "y": 554
+            },
+            {
+              "depthOffset": -19,
+              "height": 64,
+              "id": "npc_mari",
+              "name": "Mari",
+              "on_interaction": [
+                {
+                  "target": "novel-npc_mari",
+                  "type": "start_novel"
+                }
+              ],
+              "placeholder": false,
+              "reach": 24,
+              "type": "Interaction2D",
+              "width": 64,
+              "x": 1334,
+              "y": 1195,
+              "children": [
+                {
+                  "id": "npc_mari-map-portrait",
+                  "name": "Mari · портрет на карте",
+                  "type": "Interaction2D",
+                  "asset": "Assets/UI/Loading-Screen/mari.png",
+                  "x": 1356,
+                  "y": 1220,
+                  "width": 20,
+                  "height": 20,
+                  "depthOffset": 0,
+                  "spriteRegion": [
+                    28,
+                    12,
+                    340,
+                    340
+                  ]
+                }
+              ]
+            },
+            {
+              "height": 6,
+              "id": "mari_upstairs_cards",
+              "name": "Mari’s card table",
+              "on_interaction": [
+                {
+                  "target": "novel-mari_upstairs_cards",
+                  "type": "start_novel"
+                }
+              ],
+              "placeholder": false,
+              "reach": 17,
+              "type": "Interaction2D",
+              "width": 6,
+              "x": 1333,
+              "y": 1231
+            },
+            {
+              "height": 6,
+              "id": "mari_room_note",
+              "name": "Mari’s note",
+              "on_interaction": [
+                {
+                  "target": "novel-mari_room_note",
+                  "type": "start_novel"
+                }
+              ],
+              "placeholder": false,
+              "reach": 17,
+              "type": "Interaction2D",
+              "width": 6,
+              "x": 1363,
+              "y": 1237
+            }
+          ],
+          "id": "entities",
+          "name": "Персонажи и взаимодействия",
+          "type": "Group"
+        },
+        {
+          "children": [
+            {
+              "height": 128,
+              "id": "stairs-179",
+              "name": "Спуск на 1-й этаж",
+              "on_enter": [
+                {
+                  "spawn": "from_attic",
+                  "target": "mansion",
+                  "type": "load_scene"
+                }
+              ],
+              "require": {
+                "name": "carrying_radio",
+                "scope": "game"
+              },
+              "type": "Trigger",
+              "width": 112,
+              "x": 944,
+              "y": 784
+            }
+          ],
+          "id": "stairs",
+          "name": "Лестницы",
+          "type": "Group"
+        }
+      ],
+      "collisionConditions": {
+        "51": {
+          "value": false,
+          "variable": {
+            "name": "hoshi_farewell_complete",
+            "scope": "game"
+          }
+        },
+        "53": {
+          "value": false,
+          "variable": {
+            "name": "hoshi_farewell_complete",
+            "scope": "game"
+          }
+        },
+        "55": {
+          "value": false,
+          "variable": {
+            "name": "hoshi_farewell_complete",
+            "scope": "game"
+          }
+        },
+        "57": {
+          "value": false,
+          "variable": {
+            "name": "hoshi_farewell_complete",
+            "scope": "game"
+          }
+        },
+        "59": {
+          "value": false,
+          "variable": {
+            "name": "hoshi_farewell_complete",
+            "scope": "game"
+          }
+        },
+        "61": {
+          "value": false,
+          "variable": {
+            "name": "hoshi_farewell_complete",
+            "scope": "game"
+          }
+        },
+        "63": {
+          "value": false,
+          "variable": {
+            "name": "hoshi_farewell_complete",
+            "scope": "game"
+          }
+        },
+        "65": {
+          "value": false,
+          "variable": {
+            "name": "hoshi_farewell_complete",
+            "scope": "game"
+          }
+        },
+        "67": {
+          "value": false,
+          "variable": {
+            "name": "hoshi_farewell_complete",
+            "scope": "game"
+          }
+        },
+        "69": {
+          "value": false,
+          "variable": {
+            "name": "hoshi_farewell_complete",
+            "scope": "game"
+          }
+        }
+      },
+      "extraTilesets": [
+        {
+          "firstgid": 5440,
+          "source": "Assets/Mansion/Locations/Hoshi-Kitchen/terrain.tsj"
+        },
+        {
+          "firstgid": 5464,
+          "source": "Assets/Mansion/Locations/Mari-Wing/terrain.tsj"
+        },
+        {
+          "firstgid": 5492,
+          "source": "Assets/Mansion/Props/Mansion-Props/terrain.tsj"
+        },
+        {
+          "firstgid": 5920,
+          "source": "Assets/Mansion/Props/Mansion-Props/terrain_attic.tsj"
+        },
+        {
+          "firstgid": 6015,
+          "source": "Assets/Mansion/Props/Mansion-Props/terrain_basement.tsj"
+        },
+        {
+          "firstgid": 6163,
+          "source": "Assets/Mansion/Props/Mansion-Props/terrain_basement_cistern.tsj"
+        },
+        {
+          "firstgid": 6311,
+          "source": "Assets/Mansion/Props/Mansion-Props/terrain_basement_stores.tsj"
+        },
+        {
+          "firstgid": 6460,
+          "source": "Assets/Mansion/Props/Sprites/tiles/alpina_cabin/terrain.tsj"
+        },
+        {
+          "firstgid": 6500,
+          "source": "Assets/Mansion/Props/Sprites/tiles/cemetery/terrain.tsj"
+        },
+        {
+          "firstgid": 6512,
+          "source": "Assets/Mansion/Props/Sprites/tiles/electrical/terrain.tsj"
+        },
+        {
+          "firstgid": 6536,
+          "source": "Assets/Mansion/Props/Sprites/tiles/greenhouse_concepts/terrain.tsj"
+        },
+        {
+          "firstgid": 6616,
+          "source": "Assets/Mansion/Props/Sprites/tiles/kitchen/terrain.tsj"
+        },
+        {
+          "firstgid": 6656,
+          "source": "Assets/Mansion/Locations/Courtyard/mansion_night_walls.tsj"
+        },
+        {
+          "firstgid": 6720,
+          "source": "Assets/Mansion/Locations/Garden/terrain.tsj"
+        },
+        {
+          "firstgid": 6752,
+          "source": "Assets/Mansion/Locations/Street/terrain.tsj"
+        }
+      ],
+      "id": "map",
+      "name": "Особняк · второй этаж",
+      "sceneCollisionIds": [
+        91,
+        93,
+        95,
+        127,
+        129,
+        131,
+        133,
+        135,
+        140,
+        142,
+        144,
+        227,
+        229,
+        231,
+        233,
+        235,
+        237,
+        244,
+        246,
+        248,
+        250,
+        252,
+        271,
+        273,
+        282,
+        284,
+        286,
+        297,
+        299,
+        301,
+        303,
+        305,
+        307,
+        309,
+        311,
+        313
+      ],
+      "sceneObjectLayers": [
+        "props_depth",
+        "lights",
+        "entities"
+      ],
+      "type": "Map2D"
+    },
+    {
+      "asset": "Assets/UI/hud.rml",
+      "id": "hud",
+      "name": "Интерфейс особняка",
+      "type": "Interface"
+    },
+    {
+      "children": [
+        {
+          "asset": "Assets/Novels/Objects/upper-floor-hoshi_upstairs.novel",
+          "id": "novel-hoshi_upstairs",
+          "layout": "Assets/UI/dialogue.rml",
+          "mode": "modal",
+          "name": "Hoshi",
+          "type": "VisualNovel"
+        },
+        {
+          "asset": "Assets/Novels/Objects/upper-floor-upper_west_stairs_landing.novel",
+          "id": "novel-upper_west_stairs_landing",
+          "layout": "Assets/UI/dialogue.rml",
+          "mode": "modal",
+          "name": "Light the upper landing",
+          "type": "VisualNovel"
+        },
+        {
+          "asset": "Assets/Novels/Objects/upper-floor-hoshi_workbench.novel",
+          "id": "novel-hoshi_workbench",
+          "layout": "Assets/UI/dialogue.rml",
+          "mode": "modal",
+          "name": "Restore Hoshi’s workbench",
+          "type": "VisualNovel"
+        },
+        {
+          "asset": "Assets/Novels/Objects/upper-floor-hoshi_bed.novel",
+          "id": "novel-hoshi_bed",
+          "layout": "Assets/UI/dialogue.rml",
+          "mode": "modal",
+          "name": "Restore Hoshi’s bed",
+          "type": "VisualNovel"
+        },
+        {
+          "asset": "Assets/Novels/Objects/upper-floor-alpina_upstairs.novel",
+          "id": "novel-alpina_upstairs",
+          "layout": "Assets/UI/dialogue.rml",
+          "mode": "modal",
+          "name": "Alpina",
+          "type": "VisualNovel"
+        },
+        {
+          "asset": "Assets/Novels/Objects/upper-floor-operating_payphone.novel",
+          "id": "novel-operating_payphone",
+          "layout": "Assets/UI/dialogue.rml",
+          "mode": "modal",
+          "name": "Alpina · phone",
+          "type": "VisualNovel"
+        },
+        {
+          "asset": "Assets/Novels/Objects/upper-floor-operating_table.novel",
+          "id": "novel-operating_table",
+          "layout": "Assets/UI/dialogue.rml",
+          "mode": "modal",
+          "name": "Operating table",
+          "type": "VisualNovel"
+        },
+        {
+          "asset": "Assets/Novels/Objects/upper-floor-clinical_chart.novel",
+          "id": "novel-clinical_chart",
+          "layout": "Assets/UI/dialogue.rml",
+          "mode": "modal",
+          "name": "Patient chart",
+          "type": "VisualNovel"
+        },
+        {
+          "asset": "Assets/Novels/mari_first.novel",
+          "id": "novel-npc_mari",
+          "layout": "Assets/UI/dialogue.rml",
+          "mode": "modal",
+          "name": "Mari",
+          "type": "VisualNovel"
+        },
+        {
+          "asset": "Assets/Novels/Objects/upper-floor-mari_upstairs_cards.novel",
+          "id": "novel-mari_upstairs_cards",
+          "layout": "Assets/UI/dialogue.rml",
+          "mode": "modal",
+          "name": "Mari’s card table",
+          "type": "VisualNovel"
+        },
+        {
+          "asset": "Assets/Novels/Objects/upper-floor-mari_room_note.novel",
+          "id": "novel-mari_room_note",
+          "layout": "Assets/UI/dialogue.rml",
+          "mode": "modal",
+          "name": "Mari’s note",
+          "type": "VisualNovel"
+        }
+      ],
+      "id": "dialogues",
+      "name": "Диалоги",
+      "type": "Group"
+    },
+    {
+      "children": [
+        {
+          "asset": "Assets/Novels/Radio/alpina_contact.novel",
+          "id": "alpina_contact",
+          "layout": "Assets/UI/radio.rml",
+          "mode": "overlay",
+          "name": "Alpina · radio",
+          "type": "VisualNovel"
+        },
+        {
+          "asset": "Assets/Novels/Radio/alpina_power.novel",
+          "id": "alpina_power",
+          "layout": "Assets/UI/radio.rml",
+          "mode": "overlay",
+          "name": "Alpina · radio",
+          "type": "VisualNovel"
+        },
+        {
+          "asset": "Assets/Novels/Radio/alpina_second_panel.novel",
+          "id": "alpina_second_panel",
+          "layout": "Assets/UI/radio.rml",
+          "mode": "overlay",
+          "name": "Alpina · radio",
+          "type": "VisualNovel"
+        },
+        {
+          "asset": "Assets/Novels/Radio/kitchen_radio.novel",
+          "id": "kitchen_radio",
+          "layout": "Assets/UI/radio.rml",
+          "mode": "overlay",
+          "name": "Hoshi · Radio",
+          "type": "VisualNovel"
+        },
+        {
+          "asset": "Assets/Novels/Radio/kitchen_ready.novel",
+          "id": "kitchen_ready",
+          "layout": "Assets/UI/radio.rml",
+          "mode": "overlay",
+          "name": "Hoshi · Radio",
+          "type": "VisualNovel"
+        },
+        {
+          "asset": "Assets/Novels/Radio/hoshi_moved.novel",
+          "id": "hoshi_moved",
+          "layout": "Assets/UI/radio.rml",
+          "mode": "overlay",
+          "name": "Hoshi · Radio",
+          "type": "VisualNovel"
+        }
+      ],
+      "id": "radio",
+      "name": "Рация",
+      "type": "Group"
+    }
+  ],
+  "schema": 1
+}

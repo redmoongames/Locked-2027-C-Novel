@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "Deeper into the basement",
+  "placement": "floor",
+  "defaultView": "front",
+  "footprint": [
+    2,
+    1
+  ],
+  "solid": false,
+  "views": {
+    "front": {
+      "image": "Assets/Mansion/Props/Mansion-Props/stairs_hall_basement.png",
+      "width": 40,
+      "height": 56,
+      "footprint": [
+        2,
+        1
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    }
+  }
+}

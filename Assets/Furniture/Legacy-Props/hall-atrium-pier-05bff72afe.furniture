@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "Каменная колонна аркады",
+  "placement": "floor",
+  "defaultView": "front",
+  "footprint": [
+    1,
+    1
+  ],
+  "solid": false,
+  "views": {
+    "front": {
+      "image": "Assets/Mansion/Architecture/hall_atrium/pier.png",
+      "width": 20,
+      "height": 48,
+      "footprint": [
+        1,
+        1
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    }
+  }
+}

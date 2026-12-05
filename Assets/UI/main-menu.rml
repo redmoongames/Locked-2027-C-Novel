@@ -1,0 +1,9 @@
+<rml><body>
+<div x="0" y="0" width="480" height="270" background="#0A060E55"/>
+<div x="16" y="22" width="203" height="225" background="#1E151EED"/>
+<h1 id="game-title" x="25" y="46" width="185" height="43">Locked</h1>
+<p x="51" y="91" width="152">The Courtyard House</p>
+<button id="new-game" x="35" y="115" width="165" height="30" onclick="new_game prologue">New game</button>
+<button id="continue-game" x="35" y="155" width="165" height="30" onclick="continue">Continue</button>
+<button id="quit" x="35" y="195" width="165" height="30" onclick="quit">Quit</button>
+</body></rml>

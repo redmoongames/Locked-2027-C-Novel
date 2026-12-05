@@ -1,0 +1,17 @@
+{
+  "lines": [
+    {
+      "text": "Max? Can you hear me?",
+      "speaker": "Nurse"
+    },
+    {
+      "text": "Yes. I can hear you.",
+      "speaker": "Max"
+    },
+    {
+      "text": "We’re at the hospital. I’ll let the doctor know you’re awake.",
+      "speaker": "Nurse"
+    }
+  ],
+  "next": "start"
+}

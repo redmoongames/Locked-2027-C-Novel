@@ -1,0 +1,356 @@
+{
+  "schema": 1,
+  "id": "basement",
+  "name": "Подвал · котельная",
+  "objects": [
+    {
+      "id": "map",
+      "name": "Подвал · котельная",
+      "type": "Map2D",
+      "asset": "Assets/Mansion/Maps/mansion_basement_320.tmj",
+      "ambient": "#504858",
+      "collisionConditions": {},
+      "sceneObjectLayers": [
+        "props_depth",
+        "lights",
+        "entities"
+      ],
+      "children": [
+        {
+          "id": "camera",
+          "name": "Камера 2D",
+          "type": "Camera",
+          "x": 152,
+          "y": 72,
+          "width": 480,
+          "height": 270,
+          "follow": true
+        },
+        {
+          "id": "player",
+          "name": "Player",
+          "type": "Player",
+          "x": 152,
+          "y": 72,
+          "asset": "Assets/UI/Loading-Screen/max.png",
+          "spriteRegion": [
+            48,
+            34,
+            290,
+            290
+          ],
+          "width": 20,
+          "height": 20,
+          "anchorX": 10,
+          "anchorY": 20,
+          "speed": 63.0,
+          "footWidth": 12,
+          "footHeight": 8,
+          "footAnchorY": 1,
+          "walkFrames": 0
+        },
+        {
+          "id": "furniture",
+          "name": "Мебель и декор",
+          "type": "Group",
+          "children": [
+            {
+              "id": "furniture-163",
+              "name": "Up to the foyer",
+              "type": "Furniture",
+              "x": 128,
+              "y": 16,
+              "asset": "Assets/Furniture/Legacy-Props/mansion-props-stairs-basement-hall-fe66c6c481.furniture",
+              "solid": false,
+              "overhead": false,
+              "depthOffset": -56,
+              "orientation": "front"
+            },
+            {
+              "id": "furniture-167",
+              "name": "Deeper into the basement",
+              "type": "Furniture",
+              "x": 132,
+              "y": 200,
+              "asset": "Assets/Furniture/Legacy-Props/mansion-props-stairs-hall-basement-135735905e.furniture",
+              "solid": false,
+              "overhead": false,
+              "depthOffset": -56,
+              "orientation": "front"
+            },
+            {
+              "id": "furniture-172",
+              "name": "Старый котёл",
+              "type": "Furniture",
+              "x": 65,
+              "y": 64,
+              "asset": "Assets/Furniture/Legacy-Props/mansion-props-basement-boiler-70666bb299.furniture",
+              "solid": false,
+              "overhead": false,
+              "depthOffset": 0,
+              "orientation": "front"
+            },
+            {
+              "id": "furniture-173",
+              "name": "Горизонтальная труба",
+              "type": "Furniture",
+              "x": 32,
+              "y": 48,
+              "asset": "Assets/Furniture/Wall-Decor/pipe.furniture",
+              "solid": false,
+              "overhead": false,
+              "depthOffset": -16,
+              "orientation": "3x1"
+            },
+            {
+              "id": "furniture-174",
+              "name": "Ящик с инструментами",
+              "type": "Furniture",
+              "x": 48,
+              "y": 144,
+              "asset": "Assets/Furniture/Furniture/travel-case.furniture",
+              "solid": false,
+              "overhead": false,
+              "depthOffset": 0,
+              "orientation": "front"
+            },
+            {
+              "id": "furniture-176",
+              "name": "Шкаф с запчастями",
+              "type": "Furniture",
+              "x": 208,
+              "y": 80,
+              "asset": "Assets/Furniture/Furniture/tall-supply-cabinet.furniture",
+              "solid": false,
+              "overhead": false,
+              "depthOffset": 0,
+              "orientation": "front"
+            }
+          ]
+        },
+        {
+          "id": "lighting",
+          "name": "Освещение",
+          "type": "Group",
+          "children": [
+            {
+              "id": "light-181",
+              "name": "Свет 1",
+              "type": "Light2D",
+              "x": 91,
+              "y": 105,
+              "shape": "point",
+              "radius": 65,
+              "intensity": 0.7739999999999999,
+              "color": "#ce9c73",
+              "enabled": true
+            },
+            {
+              "id": "light-182",
+              "name": "Свет 2",
+              "type": "Light2D",
+              "x": 152,
+              "y": 70,
+              "shape": "point",
+              "radius": 43,
+              "intensity": 0.612,
+              "color": "#91aeb2",
+              "enabled": true
+            },
+            {
+              "id": "light-183",
+              "name": "Свет 3",
+              "type": "Light2D",
+              "x": 150,
+              "y": 174,
+              "shape": "point",
+              "radius": 68,
+              "intensity": 0.54,
+              "color": "#aaa19b",
+              "enabled": true
+            },
+            {
+              "id": "light-184",
+              "name": "Свет 4",
+              "type": "Light2D",
+              "x": 152,
+              "y": 218,
+              "shape": "point",
+              "radius": 50,
+              "intensity": 0.648,
+              "color": "#ad937a",
+              "enabled": true
+            }
+          ]
+        },
+        {
+          "id": "entities",
+          "name": "Персонажи и взаимодействия",
+          "type": "Group",
+          "children": [
+            {
+              "id": "Старый котёл",
+              "name": "Старый котёл",
+              "type": "Interaction2D",
+              "x": 85,
+              "y": 109,
+              "width": 14,
+              "height": 6,
+              "placeholder": false,
+              "reach": 24,
+              "on_interaction": [
+                {
+                  "type": "start_novel",
+                  "target": "novel-Старый котёл"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stairs",
+          "name": "Лестницы",
+          "type": "Group",
+          "children": [
+            {
+              "id": "stairs-166",
+              "name": "Подъём в холл",
+              "type": "Trigger",
+              "x": 135,
+              "y": 16,
+              "width": 34,
+              "height": 56,
+              "on_enter": [
+                {
+                  "type": "load_scene",
+                  "target": "mansion",
+                  "spawn": "from_basement"
+                }
+              ]
+            },
+            {
+              "id": "stairs-170",
+              "name": "Глубже в подвал",
+              "type": "Trigger",
+              "x": 139,
+              "y": 200,
+              "width": 26,
+              "height": 56,
+              "on_enter": [
+                {
+                  "type": "load_scene",
+                  "target": "cistern",
+                  "spawn": "from_hall"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sceneCollisionIds": [],
+      "extraTilesets": [
+        {
+          "source": "Assets/Mansion/Locations/Courtyard/terrain.tsj",
+          "firstgid": 5440
+        },
+        {
+          "source": "Assets/Mansion/Locations/Hoshi-Corridor/terrain.tsj",
+          "firstgid": 5587
+        },
+        {
+          "source": "Assets/Mansion/Locations/Hoshi-Kitchen/terrain.tsj",
+          "firstgid": 5627
+        },
+        {
+          "source": "Assets/Mansion/Locations/Hoshi-Room/terrain.tsj",
+          "firstgid": 5651
+        },
+        {
+          "source": "Assets/Mansion/Locations/Mari-Room/terrain.tsj",
+          "firstgid": 5667
+        },
+        {
+          "source": "Assets/Mansion/Locations/Mari-Wing/terrain.tsj",
+          "firstgid": 5715
+        },
+        {
+          "source": "Assets/Mansion/Props/Mansion-Props/carpets.tsj",
+          "firstgid": 5743
+        },
+        {
+          "source": "Assets/Mansion/Props/Mansion-Props/terrain.tsj",
+          "firstgid": 5839
+        },
+        {
+          "source": "Assets/Mansion/Props/Mansion-Props/terrain_attic.tsj",
+          "firstgid": 6267
+        },
+        {
+          "source": "Assets/Mansion/Props/Mansion-Props/terrain_basement_cistern.tsj",
+          "firstgid": 6362
+        },
+        {
+          "source": "Assets/Mansion/Props/Mansion-Props/terrain_basement_stores.tsj",
+          "firstgid": 6510
+        },
+        {
+          "source": "Assets/Mansion/Props/Sprites/tiles/alpina_cabin/terrain.tsj",
+          "firstgid": 6659
+        },
+        {
+          "source": "Assets/Mansion/Props/Sprites/tiles/cemetery/terrain.tsj",
+          "firstgid": 6699
+        },
+        {
+          "source": "Assets/Mansion/Props/Sprites/tiles/clinical/terrain.tsj",
+          "firstgid": 6711
+        },
+        {
+          "source": "Assets/Mansion/Props/Sprites/tiles/electrical/terrain.tsj",
+          "firstgid": 6723
+        },
+        {
+          "source": "Assets/Mansion/Props/Sprites/tiles/greenhouse_concepts/terrain.tsj",
+          "firstgid": 6747
+        },
+        {
+          "source": "Assets/Mansion/Props/Sprites/tiles/kitchen/terrain.tsj",
+          "firstgid": 6827
+        },
+        {
+          "source": "Assets/Mansion/Locations/Courtyard/mansion_night_walls.tsj",
+          "firstgid": 6867
+        },
+        {
+          "source": "Assets/Mansion/Locations/Garden/terrain.tsj",
+          "firstgid": 6931
+        },
+        {
+          "source": "Assets/Mansion/Locations/Street/terrain.tsj",
+          "firstgid": 6963
+        }
+      ]
+    },
+    {
+      "id": "hud",
+      "name": "Интерфейс особняка",
+      "type": "Interface",
+      "asset": "Assets/UI/hud.rml"
+    },
+    {
+      "id": "dialogues",
+      "name": "Диалоги",
+      "type": "Group",
+      "children": [
+        {
+          "id": "novel-Старый котёл",
+          "name": "Старый котёл",
+          "type": "VisualNovel",
+          "asset": "Assets/Novels/Objects/basement-Старый котёл.novel",
+          "mode": "modal",
+          "layout": "Assets/UI/dialogue.rml"
+        }
+      ]
+    }
+  ]
+}

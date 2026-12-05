@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "Каменный ворон",
+  "placement": "floor",
+  "defaultView": "front",
+  "footprint": [
+    1,
+    1
+  ],
+  "solid": false,
+  "views": {
+    "front": {
+      "image": "Assets/Mansion/Props/Sprites/objects/mari_raven/with_key/front.png",
+      "width": 16,
+      "height": 38,
+      "footprint": [
+        1,
+        1
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    }
+  }
+}

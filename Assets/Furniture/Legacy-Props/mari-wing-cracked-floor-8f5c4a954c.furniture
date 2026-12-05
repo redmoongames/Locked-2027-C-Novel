@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "name": "Провал в полу у кровати Мари",
+  "placement": "floor",
+  "defaultView": "front",
+  "footprint": [
+    1,
+    1
+  ],
+  "solid": false,
+  "views": {
+    "front": {
+      "image": "Assets/Mansion/Locations/Mari-Wing/cracked_floor.png",
+      "width": 22,
+      "height": 20,
+      "footprint": [
+        1,
+        1
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "spriteRegion": [
+        0,
+        0,
+        22,
+        20
+      ]
+    }
+  }
+}

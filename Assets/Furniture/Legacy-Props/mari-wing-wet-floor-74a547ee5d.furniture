@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "name": "Лужа у мойки",
+  "placement": "floor",
+  "defaultView": "front",
+  "footprint": [
+    3,
+    1
+  ],
+  "solid": false,
+  "views": {
+    "front": {
+      "image": "Assets/Mansion/Locations/Mari-Wing/wet_floor.png",
+      "width": 48,
+      "height": 36,
+      "footprint": [
+        3,
+        1
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "spriteRegion": [
+        0,
+        0,
+        48,
+        36
+      ]
+    }
+  }
+}

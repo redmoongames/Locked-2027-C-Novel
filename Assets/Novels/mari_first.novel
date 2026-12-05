@@ -1,0 +1,1224 @@
+{
+  "entry": "mari_first",
+  "blocks": {
+    "redmoon_intro": {
+      "lines": [
+        {
+          "text": "Oh, a real player. Usually, only shadows wander this part of the map.",
+          "speaker": "Redmoon-chan"
+        }
+      ],
+      "options": [
+        {
+          "text": "Who are you?",
+          "next": "redmoon_identity"
+        },
+        {
+          "text": "What is this place?",
+          "next": "redmoon_mansion"
+        },
+        {
+          "text": "Got anything interesting to tell me?",
+          "next": "redmoon_history"
+        },
+        {
+          "text": "Can you give me something?",
+          "next": "redmoon_gift"
+        },
+        {
+          "text": "Bye.",
+          "next": "redmoon_bye"
+        }
+      ]
+    },
+    "redmoon_identity": {
+      "lines": [
+        {
+          "text": "I’m Redmoon-chan. I made this game.",
+          "speaker": "Redmoon-chan"
+        },
+        {
+          "text": "This is the third game I’ve appeared in.",
+          "speaker": "Redmoon-chan"
+        },
+        {
+          "text": "So I left three clones of myself as an Easter egg. I’m one of them.",
+          "speaker": "Redmoon-chan",
+          "pose": "Assets/Visual-Novel/characters/redmoon/poses/thigh-up-a02-debug.png"
+        }
+      ],
+      "optionsFrom": "redmoon_intro"
+    },
+    "redmoon_mansion": {
+      "lines": [
+        {
+          "text": "This is the main character’s subconscious.",
+          "speaker": "Redmoon-chan",
+          "pose": "Assets/Visual-Novel/characters/redmoon/poses/thigh-up-a02-debug.png"
+        },
+        {
+          "text": "He explores the mansion, and it’s up to him what he does with it.",
+          "speaker": "Redmoon-chan"
+        },
+        {
+          "text": "By the way, the mansion’s floor plan looks a little like a brain, with a left and a right hemisphere.",
+          "speaker": "Redmoon-chan",
+          "pose": "Assets/Visual-Novel/characters/redmoon/poses/thigh-up-a02-debug.png"
+        }
+      ],
+      "optionsFrom": "redmoon_intro"
+    },
+    "redmoon_history": {
+      "lines": [
+        {
+          "text": "This is the second version of Locked. The first came out in 2020 and had just one character.",
+          "speaker": "Redmoon-chan"
+        },
+        {
+          "text": "That happens to be my favorite character in the game.",
+          "speaker": "Redmoon-chan",
+          "pose": "Assets/Visual-Novel/characters/redmoon/poses/thigh-up-a03-thanks.png"
+        }
+      ],
+      "optionsFrom": "redmoon_intro"
+    },
+    "redmoon_gift": {
+      "lines": [
+        {
+          "text": "Anything for my favorite fan.",
+          "speaker": "Redmoon-chan",
+          "pose": "Assets/Visual-Novel/characters/redmoon/poses/thigh-up-a03-thanks.png"
+        },
+        {
+          "text": "Here’s a poster of Hoshi at the beach. It’ll appear in one of the rooms in the mansion.",
+          "speaker": "Redmoon-chan",
+          "pose": "Assets/Visual-Novel/characters/redmoon/poses/thigh-up-a03-thanks.png"
+        },
+        {
+          "text": "Good luck finding that poster!",
+          "speaker": "Redmoon-chan",
+          "pose": "Assets/Visual-Novel/characters/redmoon/poses/thigh-up-a03-thanks.png"
+        }
+      ],
+      "setFlags": [
+        "redmoon_beach_poster"
+      ],
+      "optionsFrom": "redmoon_intro"
+    },
+    "redmoon_bye": {
+      "lines": [
+        {
+          "text": "Bye. I hope we meet again.",
+          "speaker": "Redmoon-chan",
+          "pose": "Assets/Visual-Novel/characters/redmoon/poses/thigh-up-a03-thanks.png"
+        }
+      ]
+    },
+    "radio_contact": {
+      "lines": [
+        {
+          "text": "Got the radio? Good. Go to the door. Let me know when you’re there.",
+          "speaker": "Alpina · radio"
+        }
+      ],
+      "options": [
+        {
+          "text": "Who are you? What’s going on here?",
+          "next": "radio_question",
+          "all": [],
+          "none": []
+        },
+        {
+          "text": "Okay. I’m heading to the door.",
+          "next": "radio_follow",
+          "all": [],
+          "none": []
+        }
+      ]
+    },
+    "radio_question": {
+      "lines": [
+        {
+          "text": "Can you tell me what’s going on?",
+          "speaker": "Max"
+        },
+        {
+          "text": "I can. Get to the door first. My name is Alpina.",
+          "speaker": "Alpina · radio"
+        }
+      ],
+      "setFlags": [
+        "radio_intro",
+        "questioned_alpina"
+      ]
+    },
+    "radio_follow": {
+      "lines": [
+        {
+          "text": "You can take the main staircase down to the hall.",
+          "speaker": "Alpina · radio"
+        }
+      ],
+      "setFlags": [
+        "radio_intro",
+        "followed_alpina"
+      ]
+    },
+    "hoshi_first": {
+      "lines": [
+        {
+          "text": "Max! Come here. I tried to lock one door and locked the whole house.",
+          "speaker": "Hoshi"
+        },
+        {
+          "text": "Are you glad to see me?",
+          "speaker": "Max"
+        },
+        {
+          "text": "Of course. Let’s talk later, before I lock something else.",
+          "speaker": "Hoshi"
+        },
+        {
+          "text": "A cabinet is blocking the kitchen. If you want to help, you can get to the lever through the cemetery and the Red Room.",
+          "speaker": "Hoshi"
+        }
+      ],
+      "setFlags": [
+        "hoshi_met"
+      ]
+    },
+    "alpina_hut": {
+      "lines": [
+        {
+          "text": "You asked what’s going on. I can answer you here.",
+          "speaker": "Alpina"
+        },
+        {
+          "text": "There’s an altar in the courtyard. Three sacrifices can destroy this house.",
+          "speaker": "Alpina"
+        },
+        {
+          "text": "Kill Hoshi. Take her Polaroid to the altar.",
+          "speaker": "Alpina"
+        },
+        {
+          "text": "You make it sound like it’s just the next thing on a list.",
+          "speaker": "Max"
+        },
+        {
+          "text": "That’s what it’s been for you so far. I told you what to do, and you did it.",
+          "speaker": "Alpina"
+        },
+        {
+          "text": "Leave her room as it is.",
+          "speaker": "Alpina"
+        }
+      ],
+      "options": [
+        {
+          "text": "I understand what you’re asking.",
+          "next": "hut_accept",
+          "all": [],
+          "none": []
+        },
+        {
+          "text": "I’ll decide what to do.",
+          "next": "hut_refuse",
+          "all": [],
+          "none": []
+        }
+      ]
+    },
+    "hut_accept": {
+      "lines": [
+        {
+          "text": "Good. Then you know where to go.",
+          "speaker": "Alpina"
+        }
+      ],
+      "setFlags": [
+        "altar_open",
+        "obeyed_hut"
+      ]
+    },
+    "hut_refuse": {
+      "lines": [
+        {
+          "text": "Decide for yourself. The altar won’t go anywhere.",
+          "speaker": "Alpina"
+        }
+      ],
+      "setFlags": [
+        "altar_open",
+        "refused_hut"
+      ]
+    },
+    "mari_first": {
+      "lines": [
+        {
+          "text": "Can we talk?",
+          "speaker": "Max"
+        },
+        {
+          "text": "After the song.",
+          "speaker": "Mari"
+        },
+        {
+          "text": "There’s nobody here.",
+          "speaker": "Max"
+        },
+        {
+          "text": "I see that. After the song.",
+          "speaker": "Mari"
+        },
+        {
+          "text": "Here’s the key. You can reach the electrical room through the living room. If you want to talk, I’ll be at the counter.",
+          "speaker": "Mari"
+        }
+      ],
+      "setFlags": [
+        "mari_met"
+      ]
+    },
+    "hoshi_history": {
+      "lines": [
+        {
+          "text": "You always laughed like that when I tried to photograph you. I missed that.",
+          "speaker": "Hoshi"
+        },
+        {
+          "text": "Me too.",
+          "speaker": "Max"
+        },
+        {
+          "text": "Then tell me yourself. What do you want my Polaroid for?",
+          "speaker": "Hoshi"
+        },
+        {
+          "text": "That morning, I said I wanted us to stay friends. We fought, and you posted my pictures. I gave them to you so they’d stay between us.",
+          "speaker": "Hoshi"
+        },
+        {
+          "text": "I didn’t think they’d spread.",
+          "speaker": "Max"
+        },
+        {
+          "text": "Would it have been easier to tell me if only one person had seen them?",
+          "speaker": "Hoshi"
+        }
+      ],
+      "setFlags": [
+        "know_hoshi"
+      ],
+      "options": [
+        {
+          "text": "Take the Polaroid.",
+          "next": "take_hoshi",
+          "all": [],
+          "none": [
+            "has_hoshi"
+          ]
+        },
+        {
+          "text": "Leave Hoshi’s Polaroid.",
+          "next": "leave_hoshi",
+          "all": [],
+          "none": []
+        }
+      ]
+    },
+    "mari_history": {
+      "lines": [
+        {
+          "text": "I saw Hoshi in the dark. She was calling you in the same voice. Are you here for my recorder?",
+          "speaker": "Mari"
+        },
+        {
+          "text": "Before that audition, I asked if I looked pretty. You said I had no business going onstage looking like that.",
+          "speaker": "Mari"
+        },
+        {
+          "text": "I meant the dress.",
+          "speaker": "Max"
+        },
+        {
+          "text": "The next day, you said you’d never said anything like that. I believed you.",
+          "speaker": "Mari"
+        },
+        {
+          "text": "I wanted you to quit and get a normal job.",
+          "speaker": "Max"
+        },
+        {
+          "text": "After you, I couldn’t sing for six months, even at home. When I started again, nobody paid me for a long time. I kept singing anyway.",
+          "speaker": "Mari"
+        }
+      ],
+      "setFlags": [
+        "know_mari"
+      ],
+      "options": [
+        {
+          "text": "Take the recorder.",
+          "next": "take_mari",
+          "all": [],
+          "none": [
+            "has_mari"
+          ]
+        },
+        {
+          "text": "Leave Mari’s recorder.",
+          "next": "leave_mari",
+          "all": [],
+          "none": []
+        }
+      ]
+    },
+    "hoshi_item": {
+      "lines": [
+        {
+          "text": "It’s my Polaroid. I’m leaving it here.",
+          "speaker": "Hoshi"
+        }
+      ],
+      "options": [
+        {
+          "text": "Take the Polaroid.",
+          "next": "take_hoshi",
+          "all": [],
+          "none": []
+        }
+      ]
+    },
+    "mari_item": {
+      "lines": [
+        {
+          "text": "I saw Hoshi in the dark. Tell me what you’re going to do with the recorder.",
+          "speaker": "Mari"
+        },
+        {
+          "text": "My songs are on the recorder. The first recording is still hard for me to hear.",
+          "speaker": "Mari"
+        }
+      ],
+      "options": [
+        {
+          "text": "Take the recorder.",
+          "next": "take_mari",
+          "all": [],
+          "none": []
+        }
+      ]
+    },
+    "take_hoshi": {
+      "lines": [
+        {
+          "text": "I took the Polaroid. As long as I have it, I can still give it back.",
+          "speaker": "Max"
+        }
+      ],
+      "setFlags": [
+        "has_hoshi"
+      ]
+    },
+    "take_mari": {
+      "lines": [
+        {
+          "text": "I took the recorder. As long as I have it, I can still give it back.",
+          "speaker": "Max"
+        }
+      ],
+      "setFlags": [
+        "has_mari"
+      ]
+    },
+    "return_hoshi": {
+      "lines": [
+        {
+          "text": "Put it here. Thanks for bringing it back.",
+          "speaker": "Hoshi"
+        }
+      ],
+      "clearFlags": [
+        "has_hoshi"
+      ]
+    },
+    "return_mari": {
+      "lines": [
+        {
+          "text": "Leave it with me. I’ll decide when to play the recording.",
+          "speaker": "Mari"
+        }
+      ],
+      "clearFlags": [
+        "has_mari"
+      ]
+    },
+    "leave_hoshi": {
+      "lines": [
+        {
+          "text": "Okay. Give me a minute, then we’ll go.",
+          "speaker": "Hoshi"
+        }
+      ]
+    },
+    "leave_mari": {
+      "lines": [
+        {
+          "text": "Okay. I’d like to stay here a little longer.",
+          "speaker": "Mari"
+        }
+      ]
+    },
+    "hoshi_ask": {
+      "lines": [
+        {
+          "text": "What did you want to ask me?",
+          "speaker": "Hoshi"
+        }
+      ],
+      "options": [
+        {
+          "text": "Ask Hoshi out.",
+          "next": "hoshi_refuse",
+          "all": [],
+          "none": []
+        }
+      ]
+    },
+    "hoshi_refuse": {
+      "lines": [
+        {
+          "text": "Want to go somewhere together? A date.",
+          "speaker": "Max"
+        },
+        {
+          "text": "Not today. I want to take pictures again. Will you help me set up a studio in the hall?",
+          "speaker": "Hoshi"
+        },
+        {
+          "text": "Do you think anyone will come here?",
+          "speaker": "Max"
+        },
+        {
+          "text": "I’ll come. We can start there.",
+          "speaker": "Hoshi"
+        }
+      ],
+      "setFlags": [
+        "plan_hoshi"
+      ]
+    },
+    "mari_ask": {
+      "lines": [
+        {
+          "text": "Go on. I’m listening.",
+          "speaker": "Mari"
+        }
+      ],
+      "options": [
+        {
+          "text": "Ask Mari out.",
+          "next": "mari_refuse",
+          "all": [],
+          "none": []
+        }
+      ]
+    },
+    "mari_refuse": {
+      "lines": [
+        {
+          "text": "Want to have dinner together?",
+          "speaker": "Max"
+        },
+        {
+          "text": "No. I want to sing for an audience.",
+          "speaker": "Mari"
+        },
+        {
+          "text": "Can I help with anything?",
+          "speaker": "Max"
+        },
+        {
+          "text": "Build a stage and a bar in the hall. I’ll put a set together. Tell me when it’s ready.",
+          "speaker": "Mari"
+        }
+      ],
+      "setFlags": [
+        "plan_mari"
+      ]
+    },
+    "hoshi_repair_more": {
+      "lines": [
+        {
+          "text": "I still have work to do upstairs. Will you help me restore the bed and the workbench in my workshop?",
+          "speaker": "Hoshi"
+        }
+      ]
+    },
+    "mari_repair_more": {
+      "lines": [
+        {
+          "text": "The bed and recording area in my room upstairs still need repairs. It’s hard to work up there right now.",
+          "speaker": "Mari"
+        }
+      ]
+    },
+    "room_mari_bed": {
+      "lines": [
+        {
+          "text": "Restoring the bed costs one memory orb.",
+          "speaker": "Max"
+        }
+      ]
+    },
+    "room_mari_bed_done": {
+      "lines": [
+        {
+          "text": "The bed is restored.",
+          "speaker": "Max"
+        }
+      ],
+      "setFlags": [
+        "mari_room_bed"
+      ]
+    },
+    "room_mari_music": {
+      "lines": [
+        {
+          "text": "Restoring the rehearsal area costs one memory orb.",
+          "speaker": "Max"
+        }
+      ]
+    },
+    "room_mari_music_done": {
+      "lines": [
+        {
+          "text": "The recording area is restored.",
+          "speaker": "Max"
+        }
+      ],
+      "setFlags": [
+        "mari_room_music"
+      ]
+    },
+    "build_hoshi": {
+      "lines": [
+        {
+          "text": "There’s room here for a photo shoot and a small exhibit. The studio needs two memory orbs.",
+          "speaker": "Hoshi"
+        }
+      ]
+    },
+    "build_hoshi_done": {
+      "lines": [
+        {
+          "text": "The photo studio is ready. Hoshi is waiting at the entrance.",
+          "speaker": "Max"
+        }
+      ],
+      "setFlags": [
+        "built_hoshi"
+      ]
+    },
+    "build_stage": {
+      "lines": [
+        {
+          "text": "Start with the stage. Two memory orbs should be enough.",
+          "speaker": "Mari"
+        }
+      ]
+    },
+    "build_stage_done": {
+      "lines": [
+        {
+          "text": "The stage is ready.",
+          "speaker": "Max"
+        }
+      ],
+      "setFlags": [
+        "built_stage"
+      ]
+    },
+    "build_bar": {
+      "lines": [
+        {
+          "text": "Put in a counter where people can stay after the song. The bar needs two memory orbs.",
+          "speaker": "Mari"
+        }
+      ]
+    },
+    "build_bar_done": {
+      "lines": [
+        {
+          "text": "The bar is ready.",
+          "speaker": "Max"
+        }
+      ],
+      "setFlags": [
+        "built_bar"
+      ]
+    },
+    "hoshi_memory": {
+      "lines": [
+        {
+          "text": "I want us to stay friends.",
+          "speaker": "Hoshi"
+        }
+      ],
+      "options": [
+        {
+          "text": "Accept her decision.",
+          "next": "hoshi_memory_done",
+          "all": [],
+          "none": []
+        },
+        {
+          "text": "I need some time.",
+          "next": "hoshi_memory_wait",
+          "all": [],
+          "none": []
+        }
+      ]
+    },
+    "hoshi_memory_wait": {
+      "lines": [
+        {
+          "text": "Okay. I’ll be here when you want to talk.",
+          "speaker": "Hoshi"
+        }
+      ]
+    },
+    "hoshi_memory_done": {
+      "lines": [
+        {
+          "text": "Okay. I wanted something else, but I understand. The photos will stay between us.",
+          "speaker": "Max"
+        },
+        {
+          "text": "Thanks. Now come on. I want to show you what we made in the hall.",
+          "speaker": "Hoshi"
+        }
+      ],
+      "setFlags": [
+        "memory_hoshi"
+      ]
+    },
+    "hoshi_date": {
+      "lines": [
+        {
+          "text": "Remember when you asked me out? I finished early today. Do you still want to?",
+          "speaker": "Hoshi"
+        },
+        {
+          "text": "I do. Where are we going?",
+          "speaker": "Max"
+        },
+        {
+          "text": "Nowhere. I closed the studio. Tonight it’s ours.",
+          "speaker": "Hoshi"
+        },
+        {
+          "text": "I have another shoot tomorrow. See you afterward? I like that we have so many evenings ahead of us now.",
+          "speaker": "Hoshi"
+        }
+      ],
+      "setFlags": [
+        "date_hoshi"
+      ]
+    },
+    "mari_memory": {
+      "lines": [
+        {
+          "text": "Be honest. Am I pretty?",
+          "speaker": "Mari"
+        }
+      ],
+      "options": [
+        {
+          "text": "Support her and stay for the show.",
+          "next": "mari_memory_done",
+          "all": [],
+          "none": []
+        },
+        {
+          "text": "Say nothing for now.",
+          "next": "mari_memory_wait",
+          "all": [],
+          "none": []
+        }
+      ]
+    },
+    "mari_memory_wait": {
+      "lines": [
+        {
+          "text": "I’m still getting ready. If you want to say something, I’ll listen.",
+          "speaker": "Mari"
+        }
+      ]
+    },
+    "mari_memory_done": {
+      "lines": [
+        {
+          "text": "Yes. And I want to hear what you’re going to sing. I’ll stay until the end.",
+          "speaker": "Max"
+        },
+        {
+          "text": "Good. Find yourself a seat, then. I’ll be out soon.",
+          "speaker": "Mari"
+        }
+      ],
+      "setFlags": [
+        "memory_mari"
+      ]
+    },
+    "mari_show": {
+      "lines": [
+        {
+          "text": "Our first poster. You printed my name bigger than the name of the venue.",
+          "speaker": "Mari"
+        },
+        {
+          "text": "There were barely any people the first time. Today I couldn’t see where you were sitting from the stage.",
+          "speaker": "Mari"
+        },
+        {
+          "text": "I heard every song, though.",
+          "speaker": "Max"
+        },
+        {
+          "text": "If more people come next time, we’ll figure out how I can find you. Let’s go to the bar. I want to spend some time with you.",
+          "speaker": "Mari"
+        }
+      ],
+      "setFlags": [
+        "show_mari"
+      ]
+    },
+    "mari_date": {
+      "lines": [
+        {
+          "text": "If I get invited to perform in another town, will you come with me?",
+          "speaker": "Mari"
+        },
+        {
+          "text": "I will. Did you see that I called?",
+          "speaker": "Max"
+        },
+        {
+          "text": "Every time.",
+          "speaker": "Mari"
+        },
+        {
+          "text": "Then why didn’t you answer?",
+          "speaker": "Max"
+        },
+        {
+          "text": "Because I still loved you. I knew I’d hear your voice and want to come back.",
+          "speaker": "Mari"
+        }
+      ],
+      "setFlags": [
+        "date_mari"
+      ]
+    },
+    "altar": {
+      "lines": [
+        {
+          "text": "There are three slots in the altar. Here I decide whose item goes in.",
+          "speaker": "Max"
+        },
+        {
+          "text": "If I offer both items, I can follow Alpina’s final instruction. The stairs to the basement will stay open.",
+          "speaker": "Max"
+        }
+      ],
+      "options": [
+        {
+          "text": "Sacrifice Hoshi’s Polaroid.",
+          "next": "confirm_offer_hoshi",
+          "all": [
+            "has_hoshi"
+          ],
+          "none": [
+            "offered_hoshi"
+          ]
+        },
+        {
+          "text": "Sacrifice Mari’s recorder.",
+          "next": "confirm_offer_mari",
+          "all": [
+            "has_mari"
+          ],
+          "none": [
+            "offered_mari"
+          ]
+        },
+        {
+          "text": "Step into the circle as Alpina instructed.",
+          "next": "ending_death",
+          "all": [
+            "offered_hoshi",
+            "offered_mari"
+          ],
+          "none": []
+        },
+        {
+          "text": "Sacrifice Alpina’s artifact.",
+          "next": "ending_wake",
+          "all": [
+            "offered_hoshi",
+            "offered_mari",
+            "has_alpina"
+          ],
+          "none": []
+        },
+        {
+          "text": "Stay with Hoshi.",
+          "next": "hoshi_vow",
+          "all": [
+            "date_hoshi"
+          ],
+          "none": [
+            "has_hoshi",
+            "offered_hoshi"
+          ]
+        },
+        {
+          "text": "Stay with Mari.",
+          "next": "mari_vow",
+          "all": [
+            "date_mari"
+          ],
+          "none": [
+            "has_mari",
+            "offered_mari"
+          ]
+        }
+      ]
+    },
+    "confirm_offer_hoshi": {
+      "lines": [
+        {
+          "text": "If I put the Polaroid down, Hoshi will die and the west wing will go dark. I can still take the camera back.",
+          "speaker": "Max"
+        }
+      ],
+      "options": [
+        {
+          "text": "Walk away with the Polaroid.",
+          "next": "defer_offering"
+        },
+        {
+          "text": "Place the Polaroid on the altar.",
+          "next": "offer_hoshi"
+        }
+      ]
+    },
+    "confirm_offer_mari": {
+      "lines": [
+        {
+          "text": "If I put the recorder down, Mari will die and the east wing will go dark. I can still take it back.",
+          "speaker": "Max"
+        }
+      ],
+      "options": [
+        {
+          "text": "Walk away with the recorder.",
+          "next": "defer_offering"
+        },
+        {
+          "text": "Place the recorder on the altar.",
+          "next": "offer_mari"
+        }
+      ]
+    },
+    "defer_offering": {
+      "lines": [
+        {
+          "text": "I’m keeping it for now.",
+          "speaker": "Max"
+        }
+      ]
+    },
+    "offer_hoshi": {
+      "lines": [
+        {
+          "text": "The Polaroid stayed on the stone. One by one, the windows in the west wing went dark.",
+          "speaker": "Max"
+        }
+      ],
+      "setFlags": [
+        "offered_hoshi"
+      ],
+      "clearFlags": [
+        "has_hoshi"
+      ]
+    },
+    "hoshi_farewell_open": {
+      "lines": [
+        {
+          "text": "I felt it the moment you put it down. The lamp was warm a second ago.",
+          "speaker": "Hoshi"
+        }
+      ]
+    },
+    "hoshi_farewell_question": {
+      "lines": [
+        {
+          "text": "When you set my Polaroid on the stone, did you know what would happen to me?",
+          "speaker": "Hoshi"
+        }
+      ],
+      "options": [
+        {
+          "text": "I knew. I put it down anyway.",
+          "next": "hoshi_farewell_admit"
+        },
+        {
+          "text": "I thought I could still come back for you.",
+          "next": "hoshi_farewell_hope"
+        }
+      ]
+    },
+    "hoshi_farewell_admit": {
+      "lines": [
+        {
+          "text": "I’m glad you told me while I can still hear you.",
+          "speaker": "Hoshi"
+        }
+      ]
+    },
+    "hoshi_farewell_hope": {
+      "lines": [
+        {
+          "text": "You did come back. Look at me while I can still see you.",
+          "speaker": "Hoshi"
+        }
+      ]
+    },
+    "hoshi_farewell_silhouette": {
+      "lines": [
+        {
+          "text": "Max. Keep talking. I can’t see the lamp anymore.",
+          "speaker": "Hoshi"
+        },
+        {
+          "text": "I’m here.",
+          "speaker": "Max"
+        }
+      ]
+    },
+    "hoshi_farewell_empty": {
+      "lines": [
+        {
+          "text": "The shadow is still moving.",
+          "speaker": "Max"
+        }
+      ]
+    },
+    "offer_mari": {
+      "lines": [
+        {
+          "text": "The recorder clicked and went quiet. The lights went out in the east wing.",
+          "speaker": "Max"
+        }
+      ],
+      "setFlags": [
+        "offered_mari"
+      ],
+      "clearFlags": [
+        "has_mari"
+      ]
+    },
+    "hoshi_vow": {
+      "lines": [
+        {
+          "text": "Come here. I want to see you tomorrow. And the day after.",
+          "speaker": "Hoshi"
+        },
+        {
+          "text": "If we go to the altar, it’s forever. I want to stay with you. Do you?",
+          "speaker": "Hoshi"
+        }
+      ],
+      "options": [
+        {
+          "text": "Stay in the mansion with Hoshi.",
+          "next": "ending_hoshi",
+          "all": [],
+          "none": [
+            "offered_mari"
+          ]
+        },
+        {
+          "text": "I sacrificed the recorder myself. I still want to stay.",
+          "next": "ending_hoshi",
+          "all": [
+            "offered_mari"
+          ],
+          "none": []
+        }
+      ]
+    },
+    "mari_vow": {
+      "lines": [
+        {
+          "text": "I’m singing again tomorrow. I want you to come. The day after, too.",
+          "speaker": "Mari"
+        },
+        {
+          "text": "If we go to the altar, it’s forever. Are you ready?",
+          "speaker": "Mari"
+        }
+      ],
+      "options": [
+        {
+          "text": "Stay in the mansion with Mari.",
+          "next": "ending_mari",
+          "all": [],
+          "none": [
+            "offered_hoshi"
+          ]
+        },
+        {
+          "text": "I sacrificed the Polaroid myself. I still want to stay.",
+          "next": "ending_mari",
+          "all": [
+            "offered_hoshi"
+          ],
+          "none": []
+        }
+      ]
+    },
+    "ending_death": {
+      "lines": [
+        {
+          "text": "There’s the third one.",
+          "speaker": "Alpina"
+        },
+        {
+          "text": "Where?",
+          "speaker": "Max"
+        },
+        {
+          "text": "In the circle. You.",
+          "speaker": "Alpina"
+        }
+      ],
+      "setFlags": [
+        "ending_death"
+      ]
+    },
+    "ending_hoshi": {
+      "lines": [
+        {
+          "text": "See you at the studio tomorrow. I’ll come get you myself.",
+          "speaker": "Hoshi"
+        }
+      ],
+      "setFlags": [
+        "ending_hoshi"
+      ]
+    },
+    "ending_mari": {
+      "lines": [
+        {
+          "text": "We have another concert tomorrow. Sit where I can find you.",
+          "speaker": "Mari"
+        }
+      ],
+      "setFlags": [
+        "ending_mari"
+      ]
+    },
+    "ending_wake": {
+      "lines": [
+        {
+          "text": "So you still want to live.",
+          "speaker": "Alpina"
+        },
+        {
+          "text": "Yes.",
+          "speaker": "Max"
+        },
+        {
+          "text": "Then say “I want to” as you put it down.",
+          "speaker": "Alpina"
+        }
+      ],
+      "setFlags": [
+        "ending_wake"
+      ],
+      "clearFlags": [
+        "has_alpina"
+      ]
+    },
+    "alpina_room": {
+      "lines": [
+        {
+          "text": "Put it in its place.",
+          "speaker": "Alpina"
+        },
+        {
+          "text": "You knew you could be the third one, too.",
+          "speaker": "Max"
+        },
+        {
+          "text": "Do you remember anything about me from before that night?",
+          "speaker": "Alpina"
+        },
+        {
+          "text": "…",
+          "speaker": "Max"
+        },
+        {
+          "text": "I saw her here. The one you were with that night. She still thought we’d broken up.",
+          "speaker": "Alpina"
+        }
+      ],
+      "options": [
+        {
+          "text": "Take Alpina’s artifact.",
+          "next": "take_alpina",
+          "all": [],
+          "none": []
+        }
+      ]
+    },
+    "take_alpina": {
+      "lines": [
+        {
+          "text": "I have her artifact. Now I know who can be sacrificed in my place.",
+          "speaker": "Max"
+        }
+      ],
+      "setFlags": [
+        "has_alpina"
+      ]
+    },
+    "return_alpina": {
+      "lines": [
+        {
+          "text": "You could have walked away with it. I’ll remember that.",
+          "speaker": "Alpina"
+        }
+      ],
+      "clearFlags": [
+        "has_alpina"
+      ]
+    },
+    "alpina_instruction": {
+      "lines": [
+        {
+          "text": "You said you’d decide for yourself. I’m waiting.",
+          "speaker": "Alpina"
+        },
+        {
+          "text": "The altar’s in the courtyard. You know what I asked.",
+          "speaker": "Alpina"
+        }
+      ]
+    }
+  }
+}

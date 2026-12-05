@@ -1,0 +1,11 @@
+{
+  "lines": [
+    {
+      "text": "Turn on the light above the worktop",
+      "speaker": ""
+    }
+  ],
+  "setFlags": [
+    "kitchen_preparation"
+  ]
+}

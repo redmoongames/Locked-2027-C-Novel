@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "outdoor_chest_front",
+  "placement": "floor",
+  "defaultView": "front",
+  "footprint": [
+    2,
+    1
+  ],
+  "solid": false,
+  "views": {
+    "front": {
+      "image": "Assets/Mansion/Props/Sprites/objects/outdoor_chest/front.png",
+      "width": 32,
+      "height": 29,
+      "footprint": [
+        2,
+        1
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "To the basement",
+  "placement": "floor",
+  "defaultView": "front",
+  "footprint": [
+    4,
+    1
+  ],
+  "solid": false,
+  "views": {
+    "front": {
+      "image": "Assets/Mansion/Locations/Courtyard/stair_medical_down_64x48.png",
+      "width": 64,
+      "height": 48,
+      "footprint": [
+        4,
+        1
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    }
+  }
+}

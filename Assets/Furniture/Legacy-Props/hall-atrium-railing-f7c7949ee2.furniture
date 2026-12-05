@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "Перила галереи",
+  "placement": "floor",
+  "defaultView": "front",
+  "footprint": [
+    13,
+    1
+  ],
+  "solid": false,
+  "views": {
+    "front": {
+      "image": "Assets/Mansion/Architecture/hall_atrium/railing.png",
+      "width": 208,
+      "height": 33,
+      "footprint": [
+        13,
+        1
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    }
+  }
+}

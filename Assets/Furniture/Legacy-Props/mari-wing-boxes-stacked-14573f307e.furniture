@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "name": "Стопка коробок у стены",
+  "placement": "floor",
+  "defaultView": "front",
+  "footprint": [
+    1,
+    1
+  ],
+  "solid": false,
+  "views": {
+    "front": {
+      "image": "Assets/Mansion/Locations/Mari-Wing/boxes_stacked.png",
+      "width": 18,
+      "height": 37,
+      "footprint": [
+        1,
+        1
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    }
+  }
+}
